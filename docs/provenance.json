@@ -1,0 +1,206 @@
+[
+  {
+    "id": "W01",
+    "scene": "总在照顾别人",
+    "theme": "慈悲",
+    "links": [
+      {
+        "locator": "S:3-3",
+        "ids": [
+          "q002"
+        ]
+      },
+      {
+        "locator": "H13:1924-1926",
+        "ids": [
+          "H13-0074"
+        ]
+      }
+    ],
+    "avoid": "不劝人继续牺牲",
+    "status": "hold",
+    "retrieval_enabled": false
+  },
+  {
+    "id": "W02",
+    "scene": "担心一直这样",
+    "theme": "无常",
+    "links": [
+      {
+        "locator": "S:5-5",
+        "ids": [
+          "q004"
+        ]
+      },
+      {
+        "locator": "H04:3956-3958",
+        "ids": [
+          "H04-0154"
+        ]
+      }
+    ],
+    "avoid": "不承诺转好",
+    "status": "hold",
+    "retrieval_enabled": false
+  },
+  {
+    "id": "W03",
+    "scene": "脑海反复重播",
+    "theme": "觉察",
+    "links": [
+      {
+        "locator": "S:24-24",
+        "ids": [
+          "q023"
+        ]
+      }
+    ],
+    "avoid": "不要求清空念头",
+    "status": "hold",
+    "retrieval_enabled": false
+  },
+  {
+    "id": "W04",
+    "scene": "说错了一句话",
+    "theme": "慈悲",
+    "links": [
+      {
+        "locator": "S:58-58",
+        "ids": [
+          "q057"
+        ]
+      }
+    ],
+    "avoid": "不替别人原谅",
+    "status": "hold",
+    "retrieval_enabled": false
+  },
+  {
+    "id": "W05",
+    "scene": "朋友先有好消息",
+    "theme": "随喜",
+    "links": [
+      {
+        "locator": "S:30-30",
+        "ids": [
+          "q029"
+        ]
+      }
+    ],
+    "avoid": "不批评嫉妒",
+    "status": "hold",
+    "retrieval_enabled": false
+  },
+  {
+    "id": "W06",
+    "scene": "没人问我累不累",
+    "theme": "被看见",
+    "links": [
+      {
+        "locator": "S:68-68",
+        "ids": [
+          "q067"
+        ]
+      }
+    ],
+    "avoid": "不贬低想被认可的需要",
+    "status": "hold",
+    "retrieval_enabled": false
+  },
+  {
+    "id": "W07",
+    "scene": "被冒犯后仍然生气",
+    "theme": "变化",
+    "links": [
+      {
+        "locator": "H13:3057-3060",
+        "ids": [
+          "H13-0117"
+        ]
+      }
+    ],
+    "avoid": "不催促平静或和解",
+    "status": "hold",
+    "retrieval_enabled": false
+  },
+  {
+    "id": "W08",
+    "scene": "盼家人来坐一坐",
+    "theme": "离别",
+    "links": [
+      {
+        "locator": "H05:5360-5362",
+        "ids": [
+          "H05-0203"
+        ]
+      }
+    ],
+    "avoid": "不评价子女",
+    "status": "hold",
+    "retrieval_enabled": false
+  },
+  {
+    "id": "W09",
+    "scene": "害怕独自面对",
+    "theme": "孤独",
+    "links": [
+      {
+        "locator": "Q:683-683",
+        "ids": [
+          "QA-055"
+        ]
+      }
+    ],
+    "avoid": "仅取问题主题，不把孤独归因于我执",
+    "status": "hold",
+    "retrieval_enabled": false
+  },
+  {
+    "id": "W10",
+    "scene": "今天有件小事很开心",
+    "theme": "喜悦",
+    "links": [
+      {
+        "locator": "Q:719-719",
+        "ids": [
+          "QA-059"
+        ]
+      }
+    ],
+    "avoid": "仅取问题主题，不用无常冲淡喜悦",
+    "status": "hold",
+    "retrieval_enabled": false
+  },
+  {
+    "id": "W11",
+    "scene": "想放下却不舍",
+    "theme": "放下",
+    "links": [
+      {
+        "locator": "S:6-6",
+        "ids": [
+          "q005"
+        ]
+      }
+    ],
+    "avoid": "不把放下当任务",
+    "status": "hold",
+    "retrieval_enabled": false
+  },
+  {
+    "id": "W12",
+    "scene": "不想再逞强",
+    "theme": "温柔",
+    "links": [
+      {
+        "locator": "S:32-32",
+        "ids": [
+          "q031"
+        ]
+      }
+    ],
+    "avoid": "不评判脆弱",
+    "status": "hold",
+    "retrieval_enabled": false
+  }
+]

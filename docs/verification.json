@@ -1,0 +1,284 @@
+{
+  "original": 3986,
+  "new_private_records": 330,
+  "review_total": 4316,
+  "live_retrieval_enabled": false,
+  "pdf_page_alignment": {
+    "exact_normalized": 835,
+    "approximate": [
+      "H02-0001"
+    ]
+  },
+  "demo_locators": [
+    {
+      "id": "DEMO-01",
+      "book": "《正见：佛陀的证悟》",
+      "src": "ZJ",
+      "loc": [
+        200,
+        200
+      ],
+      "unit": "行",
+      "old": [],
+      "review": "仅核文字，署名和授权未核",
+      "retrieval_enabled": false,
+      "pdf_pages": [
+        74,
+        75
+      ]
+    },
+    {
+      "id": "DEMO-02",
+      "book": "《人间是剧场》",
+      "src": "RJ",
+      "loc": [
+        473,
+        473
+      ],
+      "unit": "行",
+      "old": [],
+      "review": "仅核文字，署名和授权未核",
+      "retrieval_enabled": false
+    },
+    {
+      "id": "DEMO-03",
+      "book": "《正见：佛陀的证悟》",
+      "src": "ZJ",
+      "loc": [
+        148,
+        148
+      ],
+      "unit": "行",
+      "old": [],
+      "review": "仅核文字，署名和授权未核",
+      "retrieval_enabled": false,
+      "pdf_pages": [
+        57
+      ]
+    },
+    {
+      "id": "DEMO-04",
+      "book": "《正见：佛陀的证悟》",
+      "src": "ZJ",
+      "loc": [
+        156,
+        156
+      ],
+      "unit": "行",
+      "old": [],
+      "review": "仅核文字，署名和授权未核",
+      "retrieval_enabled": false,
+      "pdf_pages": [
+        59
+      ]
+    },
+    {
+      "id": "DEMO-05",
+      "book": "《正见：佛陀的证悟》",
+      "src": "ZJ",
+      "loc": [
+        176,
+        176
+      ],
+      "unit": "行",
+      "old": [],
+      "review": "仅核文字，署名和授权未核",
+      "retrieval_enabled": false,
+      "pdf_pages": [
+        65
+      ]
+    },
+    {
+      "id": "DEMO-06",
+      "book": "《正见：佛陀的证悟》",
+      "src": "ZJ",
+      "loc": [
+        200,
+        200
+      ],
+      "unit": "行",
+      "old": [],
+      "review": "仅核文字，署名和授权未核",
+      "retrieval_enabled": false,
+      "pdf_pages": [
+        74
+      ]
+    },
+    {
+      "id": "DEMO-07",
+      "book": "《慧灯之光》",
+      "src": "H05",
+      "loc": null,
+      "unit": "PDF页",
+      "old": [
+        "H05-0054"
+      ],
+      "review": "仅核文字，署名和授权未核",
+      "retrieval_enabled": false
+    },
+    {
+      "id": "DEMO-08",
+      "book": "《慧灯之光》",
+      "src": "H11",
+      "loc": null,
+      "unit": "PDF页",
+      "old": [
+        "H11-0009"
+      ],
+      "review": "仅核文字，署名和授权未核",
+      "retrieval_enabled": false
+    },
+    {
+      "id": "DEMO-09",
+      "book": "《慧灯之光》",
+      "src": "H13",
+      "loc": null,
+      "unit": "PDF页",
+      "old": [
+        "H13-0049"
+      ],
+      "review": "仅核文字，署名和授权未核",
+      "retrieval_enabled": false
+    },
+    {
+      "id": "DEMO-10",
+      "book": "《慧灯之光》",
+      "src": "H04",
+      "loc": null,
+      "unit": "PDF页",
+      "old": [
+        "H04-0058"
+      ],
+      "review": "仅核文字，署名和授权未核",
+      "retrieval_enabled": false
+    },
+    {
+      "id": "DEMO-11",
+      "book": "《慧灯之光》",
+      "src": "H04",
+      "loc": null,
+      "unit": "PDF页",
+      "old": [
+        "H04-0017"
+      ],
+      "review": "仅核文字，署名和授权未核",
+      "retrieval_enabled": false
+    },
+    {
+      "id": "DEMO-12",
+      "book": "《慧灯之光》",
+      "src": "H11",
+      "loc": null,
+      "unit": "PDF页",
+      "old": [
+        "H11-0033"
+      ],
+      "review": "仅核文字，署名和授权未核",
+      "retrieval_enabled": false
+    },
+    {
+      "id": "DEMO-13",
+      "book": "《慧灯之光》",
+      "src": "H13",
+      "loc": null,
+      "unit": "PDF页",
+      "old": [
+        "H13-0060"
+      ],
+      "review": "仅核文字，署名和授权未核",
+      "retrieval_enabled": false
+    },
+    {
+      "id": "DEMO-14",
+      "book": "《心如宝藏——达摩四论释义（上）》",
+      "src": "H01",
+      "loc": [
+        31,
+        31
+      ],
+      "unit": "PDF页",
+      "old": [
+        "H01-0020"
+      ],
+      "review": "仅核文字，署名和授权未核",
+      "retrieval_enabled": false
+    },
+    {
+      "id": "DEMO-15",
+      "book": "《心如宝藏——达摩四论释义（上）》",
+      "src": "H01",
+      "loc": [
+        60,
+        60
+      ],
+      "unit": "PDF页",
+      "old": [
+        "H01-0051"
+      ],
+      "review": "仅核文字，署名和授权未核",
+      "retrieval_enabled": false
+    },
+    {
+      "id": "DEMO-16",
+      "book": "《心如宝藏——达摩四论释义（上）》",
+      "src": "H01",
+      "loc": [
+        64,
+        64
+      ],
+      "unit": "PDF页",
+      "old": [
+        "H01-0055"
+      ],
+      "review": "仅核文字，署名和授权未核",
+      "retrieval_enabled": false
+    },
+    {
+      "id": "DEMO-17",
+      "book": "《心如宝藏——达摩四论释义（下）》",
+      "src": "H02",
+      "loc": [
+        40,
+        40
+      ],
+      "unit": "PDF页",
+      "old": [
+        "H02-0028"
+      ],
+      "review": "仅核文字，署名和授权未核",
+      "retrieval_enabled": false
+    },
+    {
+      "id": "DEMO-18",
+      "book": "《心如宝藏——达摩四论释义（下）》",
+      "src": "H02",
+      "loc": [
+        69,
+        69
+      ],
+      "unit": "PDF页",
+      "old": [
+        "H02-0060"
+      ],
+      "review": "仅核文字，署名和授权未核",
+      "retrieval_enabled": false
+    }
+  ],
+  "ZJ_scan": {
+    "pages": 199,
+    "chapters": [
+      34,
+      70,
+      98,
+      134
+    ],
+    "conclusion": 164,
+    "afterword": 190,
+    "thanks": 196,
+    "missing_from_txt_pdf_span": [
+      94,
+      189
+    ],
+    "full_ocr": false
+  }
+}
