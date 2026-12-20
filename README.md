@@ -44,3 +44,13 @@ Optional live mode uses a third-party Qwen API. Configure your own Beijing works
 真实模式会向北京百炼发送当条消息和最近至多三轮对话，可能产生费用。请使用自己的业务空间、专用密钥与虚构测试内容。请勿公开部署本机测试服务。
 
 问光只提供日常陪伴，无法替代专业支持或紧急服务。This experimental project does not provide medical care or emergency support.
+
+## 项目联系 / Contact
+
+欢迎交流项目合作与社区共建。For partnerships and community inquiries, contact **Ray** at [309134026@qq.com](mailto:309134026@qq.com).
+
+## 致谢 / Acknowledgments
+
+感谢 [East Scholars](https://www.eastscholars.com) 对问光 WISDOM 的大力支持！
+
+We warmly thank [East Scholars](https://www.eastscholars.com) for their generous support of WISDOM.

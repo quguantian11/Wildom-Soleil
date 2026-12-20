@@ -22,4 +22,12 @@
 
 倾听优先，不强加解释，不承诺疗效，不引导依赖，不预测吉凶，不冒充宗教导师。不要削弱危机处理、费用控制或隐私保护。请勿在公开 Issue 或 PR 中提交真实倾诉、联系方式、密钥、工作空间标识、日志、未授权引文或整本书。
 
-Never post secrets, real chat logs, personal details or private texts. For security issues, use private reporting if available. Otherwise request a private contact channel without revealing details.
+Never post secrets, real chat logs, personal details or private texts.
+
+## 联系项目负责人 / Contact
+
+**Ray** · [309134026@qq.com](mailto:309134026@qq.com)
+
+项目合作、参与共建或需要私下反馈的问题，欢迎邮件联系 Ray。一般建议请优先使用 Issues，方便大家一起讨论。
+
+Email Ray for partnerships, contributor inquiries or private feedback. For general suggestions, please open an issue so others can join the discussion.
