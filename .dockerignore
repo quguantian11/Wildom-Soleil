@@ -1,0 +1,7 @@
+.env*
+.git
+**/node_modules
+**/__pycache__
+docs
+legacy_static
+data/*review*

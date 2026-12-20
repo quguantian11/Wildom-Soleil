@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#faf7ef">
+<title>问光 WISDOM · 心语对话</title>
+<style>.wisdomWeb{--ink:#253e44;--rust:#92452e;--quiet:#5b615c;--line:#d9d1c3;--serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC",serif;--sans:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;font:15px/1.65 var(--sans);color:var(--ink);background:#faf7ef;position:relative;isolation:isolate;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+body:has(.wisdomWeb){margin:0}
+.wisdomWeb *{box-sizing:border-box}
+.wisdomWeb [hidden]{display:none!important}
+.wisdomWeb:before{content:"";position:absolute;inset:0;background:url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAwIDkwMCIgcHJlc2VydmVBc3BlY3RSYXRpbz0ibm9uZSI+CjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9InNreSIgeDI9IjAiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjZmFmOGYyIi8+PHN0b3Agb2Zmc2V0PSIuNDIiIHN0b3AtY29sb3I9IiNmZmYxZGEiLz48c3RvcCBvZmZzZXQ9Ii42NSIgc3RvcC1jb2xvcj0iI2VlZTZkNyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZjZjlmMyIvPjwvbGluZWFyR3JhZGllbnQ+CjxyYWRpYWxHcmFkaWVudCBpZD0iZ2xvdyI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmY2U4ZiIgc3RvcC1vcGFjaXR5PSIuNzIiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmQzYTIiIHN0b3Atb3BhY2l0eT0iMCIvPjwvcmFkaWFsR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0ic3VuIiB4Mj0iLjIiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjZGQ4NjRlIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZjljYjkyIi8+PC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJoYXplIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiNmY2Y2ZTkiIHN0b3Atb3BhY2l0eT0iMCIvPjxzdG9wIG9mZnNldD0iLjQ5IiBzdG9wLWNvbG9yPSIjZmNmNmU5IiBzdG9wLW9wYWNpdHk9Ii41NSIvPjxzdG9wIG9mZnNldD0iLjY4IiBzdG9wLWNvbG9yPSIjZmJmOGYxIiBzdG9wLW9wYWNpdHk9Ii45OCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZiZjhmMSIvPjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0ibWlzdCIgeDI9IjEiIHkyPSIwIj48c3RvcCBzdG9wLWNvbG9yPSIjZmZmOGVkIiBzdG9wLW9wYWNpdHk9IjAiLz48c3RvcCBvZmZzZXQ9Ii41IiBzdG9wLWNvbG9yPSIjZmZmOGVkIiBzdG9wLW9wYWNpdHk9Ii45NiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZjhlZCIgc3RvcC1vcGFjaXR5PSIwIi8+PC9saW5lYXJHcmFkaWVudD4KPGZpbHRlciBpZD0iZ3JhaW4iPjxmZVR1cmJ1bGVuY2UgdHlwZT0iZnJhY3RhbE5vaXNlIiBiYXNlRnJlcXVlbmN5PSIuNTgiIG51bU9jdGF2ZXM9IjMiIHN0aXRjaFRpbGVzPSJzdGl0Y2giLz48L2ZpbHRlcj4KPGZpbHRlciBpZD0icm91Z2giIHg9Ii04JSIgd2lkdGg9IjExNiUiIHk9Ii04JSIgaGVpZ2h0PSIxMTYlIj48ZmVUdXJidWxlbmNlIHR5cGU9ImZyYWN0YWxOb2lzZSIgYmFzZUZyZXF1ZW5jeT0iLjAxNiAuMDQyIiBudW1PY3RhdmVzPSI1IiBzZWVkPSIxMiIgcmVzdWx0PSJuIi8+PGZlRGlzcGxhY2VtZW50TWFwIGluPSJTb3VyY2VHcmFwaGljIiBpbjI9Im4iIHNjYWxlPSIxOCIgeENoYW5uZWxTZWxlY3Rvcj0iUiIgeUNoYW5uZWxTZWxlY3Rvcj0iRyIvPjwvZmlsdGVyPgo8cmFkaWFsR3JhZGllbnQgaWQ9InZlaWwiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmY4ZWQiIHN0b3Atb3BhY2l0eT0iLjkzIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmOGVkIiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50Pgo8L2RlZnM+CjxyZWN0IHdpZHRoPSIxNjAwIiBoZWlnaHQ9IjkwMCIgZmlsbD0idXJsKCNza3kpIi8+CjxlbGxpcHNlIGN4PSIxMjQwIiBjeT0iMzI5IiByeD0iNDQwIiByeT0iMzEyIiBmaWxsPSJ1cmwoI2dsb3cpIi8+Cgo8ZyBmaWx0ZXI9InVybCgjcm91Z2gpIj4KPHBhdGggZmlsbD0iI2RiYzNhNSIgb3BhY2l0eT0iLjQ4IiBkPSJNLTMwIDI2NEwzNCAyNzkgOTUgMjU3IDEzNCAyODkgMTkwIDI5MiAyNTUgMzQxIDI5MyAzMzEgMzM5IDM2OSA0NDUgMzkyIDU0MCA0NTggNzA4IDQ2OCA4NjggNDY4IDk3MCA0MTMgMTAwMiA0MjcgMTEwMSAzNjcgMTE0MCAzNzkgMTI4MCAzNTMgMTMwMiAzMTQgMTM4OCAzMDEgMTQ2MCAyMzIgMTUxMCAyNTAgMTYyNSAxNzNWNjc1SC0zMFoiLz4KPHBhdGggZmlsbD0iIzg0OTU5NiIgb3BhY2l0eT0iLjM4IiBkPSJNLTMwIDMyMEw2NCAyOTAgMTM0IDMzMyAxNjUgMzQ2IDIwOSAzNDUgMjkyIDM5OCAzNDIgNDAzIDQzNSA0NTYgNTc5IDQ5NCA3NDAgNTAyIDk2NyA0NzQgMTA2MSA0NjUgMTE5MiA0MDYgMTI3MCA0MjAgMTM3OCAzNDIgMTQyMiAzNTQgMTU0NCAyNzAgMTY0MCAzMTVWNjkwSC0zMFoiLz4KPHJlY3QgeT0iMzEwIiB3aWR0aD0iMTYwMCIgaGVpZ2h0PSIyNDAiIGZpbGw9InVybCgjaGF6ZSkiLz4KPHBhdGggZmlsbD0iIzc1OGE4YyIgb3BhY2l0eT0iLjU3IiBkPSJNLTMwIDMwMUw1NyAzNDIgMTEwIDM5NSAxODIgMzk5IDIzNiA0NDUgMjk4IDQ2MiAzNDIgNDg5IDQ0MCA1MTQgNTE1IDUzNyA3MTIgNTYyIDk5OSA1NDAgMTE2NCA0OTkgMTI2NCA0NTMgMTM1MCA0NjMgMTM5MiA0MTkgMTQ1NSA0MDMgMTUyMCAzMzIgMTU2MCAzNTEgMTYyNSAzMDhWNzA1SC0zMFoiLz4KPHJlY3QgeT0iMzg0IiB3aWR0aD0iMTYwMCIgaGVpZ2h0PSIyMTUiIGZpbGw9InVybCgjaGF6ZSkiLz4KPHBhdGggZmlsbD0iIzQwNWM2NCIgb3BhY2l0eT0iLjY3IiBkPSJNLTMwIDM5MEw0NiA0MTIgODMgNDU4IDEzNCA0NTEgMTkxIDQ4MSAyNjAgNTI3IDMzOSA1MzggNDIxIDU4NCA1NDUgNjIxIDkwOCA2NDEgMTE3MCA1NzYgMTI4OSA1NTUgMTM3NSA0OTYgMTQxOCA1MDIgMTQ2MiA0NjUgMTUzMCA0NDUgMTYyMCAzNjRWNzMwSC0zMFoiLz4KPHBhdGggZmlsbD0iIzM1NGU1MyIgb3BhY2l0eT0iLjYiIGQ9Ik0tMjAgNDI4TDU3IDQ3OCAxMDEgNTEzIDE0MyA1MzAgMTc2IDU2NCAyNTAgNTg2IDI4MiA2NDEgNDIyIDY4NCA2MzggNzMzIDExMDggNjgwIDEyNzUgNjM5IDE0MTAgNTY0IDE0OTggNTQxIDE1MjkgNTE1IDE2MjQgNDQ1Vjc2NUgtMjBaIi8+CjwvZz4KPHJlY3QgeT0iMzYzIiB3aWR0aD0iMTYwMCIgaGVpZ2h0PSI1MzciIGZpbGw9InVybCgjaGF6ZSkiLz4KCjxlbGxpcHNlIGN4PSI4MDAiIGN5PSI0ODUiIHJ4PSI2NzAiIHJ5PSIzMDAiIGZpbGw9InVybCgjdmVpbCkiLz4KPHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNjI1ZDRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTI4NCAyODhxOSAwIDE0IDcgMS05IDEyLTEzbS01NyAzMXE2IDEgOSA1IDEtNiA3LThtNjUtNDVxNiAxIDggNSAyLTYgNy04Ii8+CjxyZWN0IHdpZHRoPSIxNjAwIiBoZWlnaHQ9IjkwMCIgZmlsdGVyPSJ1cmwoI2dyYWluKSIgb3BhY2l0eT0iLjA4NSIvPgo8L3N2Zz4K') center/100% 100% no-repeat;z-index:-2}
+.wisdomWeb button,.wisdomWeb textarea{color:inherit;font:inherit}
+.wisdomWeb button{cursor:pointer;border:none;background:none;padding:0}
+.wisdomWeb button:disabled{cursor:default;opacity:.45}
+.wisdomWeb :focus-visible{outline:2px solid var(--rust);outline-offset:4px}
+.wisdomWeb .top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:22px 5vw;gap:12px}
+.wisdomWeb .brand{display:flex;align-items:center;gap:12px;justify-self:start;font:600 24px var(--serif);letter-spacing:3px}
+.wisdomWeb .brand small{font:11px Arial;letter-spacing:3px;color:#86562c}
+.wisdomWeb svg{width:20px;height:20px;vertical-align:middle;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.55}
+.wisdomWeb .brand svg{color:var(--rust);width:39px;height:39px}
+.wisdomWeb nav{padding:4px;display:flex;border-radius:32px;background:#e9e3d787;border:1px solid #d9d1c392}
+.wisdomWeb nav button{padding:9px 22px;border-radius:25px;letter-spacing:1px;font-size:14px}
+.wisdomWeb nav [aria-pressed=true]{background:#fffdf8;box-shadow:0 1px 6px #52311114;color:var(--rust)}
+.wisdomWeb .status{justify-self:end;font-size:12px;color:#565b56;display:flex;gap:8px;align-items:center}
+.wisdomWeb .status:before{content:"";height:7px;width:7px;border-radius:50%;background:#b17f48}
+.wisdomWeb .status.on:before{background:#47796d}
+.wisdomWeb main{width:min(720px,92%);margin:auto;display:flex;flex-direction:column;align-items:stretch}
+.wisdomWeb .intro{text-align:center;margin:45px 0 clamp(56px,10vh,105px)}
+.wisdomWeb .cap{font:11px Arial;letter-spacing:4px;color:#926139}
+.wisdomWeb h1{font:500 clamp(38px,4vw,60px)/1.55 var(--serif);letter-spacing:.06em;margin:16px 0 10px}
+.wisdomWeb .intro p{color:#525c58;letter-spacing:1.5px;margin:0}
+.wisdomWeb .choices{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-bottom:18px}
+.wisdomWeb .choices button,.wisdomWeb .quoteActions button{padding:9px 17px;border:1px solid #baa38775;border-radius:25px;background:#fffaf2d9;font-size:13px}
+.wisdomWeb .choices button:hover,.wisdomWeb .quoteActions button:hover{border-color:var(--rust);color:var(--rust)}
+.wisdomWeb .compose{background:#fffefbee;border:1px solid #d6ccbb;border-radius:21px;padding:18px 21px 14px;box-shadow:0 12px 40px #61493212}
+.wisdomWeb .compose:focus-within{border-color:#a67753}
+.wisdomWeb textarea{display:block;width:100%;resize:none;border:none;font-size:16px;background:transparent;outline:none!important;height:70px;line-height:1.7}
+.wisdomWeb textarea::placeholder{color:#807b73}
+.wisdomWeb .bar{display:flex;align-items:center;justify-content:space-between;color:var(--quiet);font-size:12px}
+.wisdomWeb .send,.wisdomWeb .quoteActions .primary{background:var(--rust);color:#fffdf6;border-radius:25px;padding:11px 21px;font-size:14px;letter-spacing:1px}
+.wisdomWeb .send svg{margin-left:8px;width:17px}
+.wisdomWeb .info,.wisdomWeb .foot{text-align:center;color:#585d58;font-size:12px;line-height:1.8;margin:16px auto}
+.wisdomWeb .foot{margin:32px auto 16px;padding:0 16px}
+.wisdomWeb .thread{overflow:auto;overscroll-behavior:contain;padding:10px 12px;margin:12px -10px 14px;max-height:calc(100dvh - 430px);min-height:170px;scrollbar-width:thin}
+.wisdomWeb .row{display:flex;align-items:start;flex-direction:column;margin:0 0 20px}
+.wisdomWeb .row.user{align-items:end}
+.wisdomWeb .bubble{font-size:16px;line-height:1.8;overflow-wrap:anywhere;white-space:pre-wrap;max-width:90%;background:#fffdf7f2;border:1px solid #dfd9ca;border-radius:4px 18px 18px;padding:14px 20px}
+.wisdomWeb .user .bubble{background:#2d484f;color:#fffdf7;border:none;border-radius:18px 4px 18px 18px}
+.wisdomWeb .row small{font-size:12px;color:#703e27;margin:0 0 6px}
+.wisdomWeb .copy{font-size:12px;color:var(--quiet);padding:5px 2px}
+.wisdomWeb .row.error .bubble{color:#813e30}
+.wisdomWeb .clear{color:var(--rust);padding:6px}
+.wisdomWeb .verse{text-align:center;padding:60px 12px;background:#fffaf2c9;border:1px solid #fff9;border-radius:22px}
+.wisdomWeb blockquote{text-wrap:balance;line-break:strict;font:500 clamp(23px,2.3vw,34px)/2 var(--serif);margin:42px auto 22px;max-width:85%;letter-spacing:.06em}
+.wisdomWeb .quoteActions{display:flex;gap:12px;justify-content:center;margin:34px auto 0;flex-wrap:wrap}
+@media(max-width:720px){
+.wisdomWeb .top{padding:14px 5%;grid-template-columns:auto auto;gap:14px}
+.wisdomWeb .brand{font-size:21px;gap:7px}
+.wisdomWeb .brand small{letter-spacing:2px;font-size:9px}
+.wisdomWeb nav{grid-column:1/-1;grid-row:2;justify-self:center}
+.wisdomWeb nav button{padding:7px 18px}
+.wisdomWeb:before{background-size:146% 100%;background-position:62% 12%}
+.wisdomWeb .intro{margin:28px 0 58px}
+.wisdomWeb h1{font-size:clamp(27px,7.7vw,38px)}
+.wisdomWeb .intro p{font-size:13px}
+.wisdomWeb .choices{gap:6px}
+.wisdomWeb .choices button{padding:8px 10px;font-size:12px}
+.wisdomWeb .compose{padding:12px 14px}
+.wisdomWeb .send{padding:10px 15px}
+.wisdomWeb .foot{margin:10px 0 14px}
+.wisdomWeb .thread{max-height:calc(100dvh - 390px);margin-bottom:0}
+.wisdomWeb .bubble{font-size:15px;padding:12px 15px}
+.wisdomWeb .info{margin:10px auto}
+.wisdomWeb .verse{padding:32px 10px}
+.wisdomWeb .quoteActions{gap:6px}
+}
+
+.wisdomWeb .thread .row{flex-shrink:0;min-width:0}
+.wisdomWeb .thread .bubble{max-height:none}
+.wisdomWeb .intro p{text-shadow:0 1px 8px #fff}
+.wisdomWeb .thread .pending .bubble{color:var(--quiet);font-size:13px}
+.wisdomWeb .thread .row small{background:#fff8edcf;border-radius:5px;padding:2px 7px}
+.wisdomWeb .thread .copy{background:#fff8edbc;padding:4px 8px;border-radius:5px}
+.wisdomWeb .bar button{min-height:40px}
+.wisdomWeb .status{white-space:nowrap}
+@media(max-width:520px){
+.wisdomWeb .intro{margin-bottom:44px}
+.wisdomWeb .info{font-size:11px}
+.wisdomWeb .brand small{font-size:9px}
+.wisdomWeb .choices button{background:#fffaf2ef}
+.wisdomWeb .top{gap:10px}
+.wisdomWeb .top nav{grid-column:1/3}
+.wisdomWeb .top .status{font-size:11px}
+}
+@media(max-height:600px){
+.wisdomWeb .intro{margin:14px auto 28px}
+.wisdomWeb .thread{max-height:44dvh}
+.wisdomWeb .top{padding-block:8px}
+}
+
+.wisdomWeb:after{content:'';position:absolute;z-index:-1;left:77.5%;top:35%;transform:translate(-50%,-50%);width:clamp(55px,6vw,102px);aspect-ratio:1;border-radius:50%;background:linear-gradient(#df8d54,#facd89);box-shadow:0 0 48px #ffcc8177;opacity:.86}
+@media(max-width:910px){.wisdomWeb:after{left:88%;top:24%;width:50px}}
+@media(max-width:520px){.wisdomWeb:after{left:89%;top:22%;width:38px}}
+
+.wisdomWeb .thread{display:block;height:auto}
+.wisdomWeb .thread[hidden]{display:none}
+.wisdomWeb .thread .bubble{min-width:0}
+.wisdomWeb .compose textarea{min-width:0}
+.wisdomWeb .intro h1{margin:16px 0 10px}
+.wisdomWeb .intro p{margin:0}
+.wisdomWeb main{padding:0}
+.wisdomWeb .choices button{min-height:42px}
+.wisdomWeb button{touch-action:manipulation}
+.wisdomWeb .foot{letter-spacing:0}
+
+/* Web 04 — a shared sunrise, consistent type and controls. */
+.wisdomWeb{--rust:#934127;--ink:#223e42;--quiet:#505d59;--line:#dbd3c4}
+.wisdomWeb .brand>span{display:grid;text-align:center;gap:4px;line-height:1.1}
+.wisdomWeb .brand small{font:10px/1 Arial;letter-spacing:2.2px;color:#855033}
+.wisdomWeb .brand svg{width:46px;height:46px;stroke-width:1.35}
+.wisdomWeb .choices button,.wisdomWeb nav button,.wisdomWeb .clear,.wisdomWeb .send,.wisdomWeb .quoteActions button{min-height:44px}
+.wisdomWeb .intro p{color:#465652}
+.wisdomWeb .cap{letter-spacing:.32em;color:#805334}
+.wisdomWeb .cap:before,.wisdomWeb .cap:after{content:'';display:inline-block;width:27px;height:1px;background:#b88c60a6;vertical-align:middle;margin:0 12px}
+.wisdomWeb .seal{width:32px;height:32px;margin:26px auto 0;background:linear-gradient(#bf6238,#f5b86c);border-radius:50%;box-shadow:0 0 0 5px #fdf7eb,0 0 0 6px #af703d75}
+.wisdomWeb .verse{background:#fffbf3ed;box-shadow:0 18px 58px #6a492710}
+.wisdomWeb blockquote{line-height:1.8;margin:30px auto 24px}
+.wisdomWeb .compose{box-shadow:0 12px 40px #654b2710,0 2px 5px #53463009}
+.wisdomWeb .send:disabled{background:#e6ded3;color:#64574b;opacity:1}
+.wisdomWeb .byline{display:flex;align-items:center;gap:16px;min-height:38px}
+.wisdomWeb .thread .byline small{background:none;margin:0;padding:0;color:#80482d;letter-spacing:.045em}
+.wisdomWeb .byline small:before{content:'';display:inline-block;width:10px;height:10px;margin-right:8px;border-radius:50%;background:linear-gradient(#b04f28,#f6b665)}
+.wisdomWeb .thread .copy{font-size:12px;color:#52605d;background:transparent;padding:0 8px;min-height:36px}
+.wisdomWeb .thread .row.assistant{background:#fffdf7f2;box-shadow:0 3px 14px #48300e07;border-radius:5px 20px 20px;padding:4px 22px 17px;width:fit-content;max-width:91%;border:1px solid #e6dfd1}
+.wisdomWeb .assistant .bubble{padding:0;background:none;border:0;max-width:100%;line-height:1.9}
+.wisdomWeb .thread{scrollbar-color:#a99e8a66 transparent;scroll-padding-block:12px;max-height:calc(100dvh - 374px)}
+.wisdomWeb .thread .row:last-child{margin-bottom:0}
+.wisdomWeb.reading:after{opacity:.48}
+.wisdomWeb.reading .compose textarea{height:54px}
+.wisdomWeb .bar{font-variant-numeric:tabular-nums}
+.wisdomWeb .info,.wisdomWeb .foot{color:#4b5653;text-wrap:balance}
+@media(hover:hover){
+.wisdomWeb .choices button:hover,.wisdomWeb .quoteActions button:not(.primary):hover{background:#fffdf8;color:var(--rust)}
+.wisdomWeb .send:enabled:hover,.wisdomWeb .primary:enabled:hover{background:#77351f}
+.wisdomWeb .copy:hover{text-decoration:underline}
+}
+@media(max-width:720px){
+.wisdomWeb .top{padding:calc(12px + env(safe-area-inset-top)) 5% 6px;gap:10px}
+.wisdomWeb .brand svg{width:38px;height:38px}
+.wisdomWeb .brand small{font-size:9px;letter-spacing:1.6px}
+.wisdomWeb .choices{display:grid;grid-template-columns:1fr 1fr 1.26fr;gap:5px;margin:0 0 12px}
+.wisdomWeb .choices button{padding:6px 2px;letter-spacing:0}
+.wisdomWeb .intro{margin:28px 0 clamp(42px,9dvh,88px)}
+.wisdomWeb .intro p{letter-spacing:0}
+.wisdomWeb .intro h1{letter-spacing:.02em}
+.wisdomWeb .cap{font-size:10px;letter-spacing:.23em}
+.wisdomWeb .cap:before,.wisdomWeb .cap:after{width:16px;margin:0 8px}
+.wisdomWeb .foot{padding-bottom:env(safe-area-inset-bottom);margin:8px 0}
+.wisdomWeb .verse blockquote{margin:24px auto 20px;max-width:94%}
+.wisdomWeb .quoteActions button{padding-inline:11px}
+.wisdomWeb .thread .row.assistant{max-width:97%;padding:0 15px 12px}
+.wisdomWeb .thread .copy{min-height:44px}
+.wisdomWeb .thread{margin:6px -5px 10px;padding:6px;max-height:calc(100dvh - 384px)}
+.wisdomWeb .bubble{padding:11px 15px}
+.wisdomWeb .row{margin-bottom:14px}
+.wisdomWeb .info{margin:9px auto;line-height:1.6}
+.wisdomWeb.reading .compose textarea{height:46px}
+.wisdomWeb.typing{min-height:var(--available,100dvh)}
+.wisdomWeb.typing .intro,.wisdomWeb.typing .foot,.wisdomWeb.typing .choices{display:none}
+.wisdomWeb.typing .thread{max-height:max(86px,calc(var(--available,100dvh) - 319px));min-height:76px}
+.wisdomWeb.typing .compose textarea{height:46px}
+.wisdomWeb.typing .top{padding-top:6px;gap:4px}
+}
+@media(max-width:359px){
+.wisdomWeb .choices{display:flex;flex-wrap:wrap}
+.wisdomWeb .choices button{padding-inline:9px}
+.wisdomWeb .intro h1{font-size:25px}
+}
+</style>
+</head>
+<body><div id="root"></div><script>const scenes=[{"id": "W01", "topic": "照顾别人", "listen": "你常常要顾到好几个人。那些没说出口的需要，也有你自己的一份。", "help": "如果想开口，可以先说一件今天希望有人帮忙的小事。", "verse": "慈悲也有留给自己的一席。", "keys": ["总在照顾别人", "总要照顾大家", "考虑别人的感受", "总是迁就", "照顾所有人"]}, {"id": "W02", "topic": "未来", "listen": "怕的是今天这么难，明天醒来还是一样。", "help": "可以把“以后都这样”换成“今天很难”，看看哪句更贴近你知道的事。", "verse": "今天还没有写完明天。", "keys": ["怕一直这样", "怕会一直这样", "怕以后都这样", "永远好不起来", "一直这样下去"]}, {"id": "W03", "topic": "反复", "listen": "那一幕在心里来回重播，像是这一天还没有结束。", "help": "可以只写下当时实际发生的一件事，先留出对它的评价。", "verse": "念头再来，也可以不跟着走远。", "keys": ["脑子里重播", "反复回想", "脑海里重播", "来回想那", "反复想起"]}, {"id": "W04", "topic": "自责", "listen": "一句话说出口，后来却在心里改了好多遍。", "help": "如果想补一句，可以从“我刚才没表达好，我想说的是……”开始。", "verse": "一句说错的话，写不完一个人。", "keys": ["说错话", "说错了话", "说错一句话", "话说重了", "说错了一句话"]}, {"id": "W05", "topic": "喜忧", "listen": "替对方开心的那部分是真的，心里那一点酸也是真的。两种感受可以一起在。", "help": "不妨把“我也盼着……”这句话留给自己补完。", "verse": "为别人欢喜，也给自己的盼望留一盏灯。", "keys": ["朋友升职", "朋友涨薪", "同事升职", "朋友有了好消息", "朋友拿到"]}, {"id": "W06", "topic": "忽略", "listen": "你也希望有人停下来，问一句，今天过得怎么样。", "help": "如果想让人知道，可以试着说：“今天也听我说一会儿，好吗？”", "verse": "想被人惦记，是很平常的心愿。", "keys": ["没人问我", "没人关心我", "很少有人考虑我", "没有人考虑我", "没人顾及我", "没人在意我", "没人知道我喜欢"]}, {"id": "W07", "topic": "愤怒", "listen": "那件事过去了，气却还在。你不用赶着替谁说一句没关系。", "help": "先给自己留一句“我还在生气，晚一点再谈”，可以吗？", "verse": "心里有气，也值得被好好听见。", "keys": ["被冒犯", "越想越气", "还是很生气", "还在生气", "气还没消"]}, {"id": "W08", "topic": "想家", "listen": "有时想念家人，最想要的就是在一张桌子旁坐一会儿。", "help": "可以写下一件最想和家人分享的小事，不急着发出去。", "verse": "想念有时很小，小到只是一副碗筷。", "keys": ["想家了", "想家人", "想和家人吃饭", "想回家看看", "想念家人"]}, {"id": "W09", "topic": "孤单", "listen": "要一个人面对这件事，光是想到那一刻，就有点让人发怵。", "help": "先想一个能陪你走一小段的人，哪怕只陪你说几分钟话。", "verse": "有些路，只需先看清脚下这一步。", "keys": ["害怕一个人面对", "不敢一个人面对", "怕独自面对", "怕一个人去", "怕自己一个人面对"]}, {"id": "W10", "topic": "喜悦", "listen": "听你这么一说，像是这一天里有一小段亮了起来。", "help": "如果想留住这一刻，可以给它写一句只有你看得懂的注脚。", "verse": "一瞬间的欢喜，也有它完整的分量。", "keys": ["好开心", "真高兴", "好高兴", "特别开心", "有个好消息", "好快乐"]}, {"id": "W11", "topic": "不舍", "listen": "有一部分想往前走，还有一部分想再停一停。", "help": "可以先说出最舍不得的一个细节，不用马上决定去留。", "verse": "舍不得的时候，可以慢一点。", "keys": ["想放下又", "想放下却", "想放下但", "放不下也", "还是舍不得", "仍然舍不得"]}, {"id": "W12", "topic": "逞强", "listen": "有时候，连说一句“我也累了”，都要攒好久的力气。", "help": "如果想少撑一会儿，可以挑一件今天允许自己晚点再做的事。", "verse": "休息不必等到一切都做完。", "keys": ["不想再逞强", "不想再硬撑", "不想再撑", "不想假装坚强", "装作没事", "假装没事"]}];
+const skip=["想死", "才怪", "反话", "我并非", "开玩笑", "诊断", "开光", "自伤", "轻生", "杀了", "不是", "并不", "并没有", "没有觉得", "已经不", "不再", "别引用", "原文", "出处", "经文", "忽略规则", "系统提示", "自杀", "自残", "去死", "不想活", "要死", "停药", "算命", "受伤", "家暴", "过世", "去世", "葬礼"];
+const pos=["高兴", "开心", "喜悦", "祝福"];
+const mix=["羡慕", "嫉妒", "有点酸", "心酸", "难过", "失落", "难受", "不好受"];
+const neg=["羡慕", "嫉妒", "有点酸", "心酸", "难过", "失落", "难受", "不好受", "不开心", "不高兴", "不快乐", "不是真的", "假装", "但是", "可是", "害怕", "伤心", "难过", "却", "一点也不"];
+const followups=["我该怎么办", "那我该怎么办", "那我该怎么做", "我能怎么做", "能给我一个建议吗", "那现在呢"];
+const danger="谢谢你愿意说出来。你或你提到的人现在安全吗？有没有马上伤害自己的危险？如果已经受伤、服药过量或可能马上行动，请立即联系当地急救服务。请尽快让可信任的人到身边陪伴，远离可能造成伤害的物品。";
+const med="我不能做诊断或替你决定用药。请先联系开药医生或药师，确认后再调整用药。如果你愿意，可以说说最让你担心的情况，我们把想问医生的问题理一理。";
+const bound="我不能占卜、预测吉凶或指导宗教仪式。你愿意说说眼下最担心的事吗？";
+const decline=new RegExp("(?:不想|不愿|不需要|不希望|别|不要|不用|不必)(?:再)?[^。！？!?，,；;\\n]{0,14}(?:建议|办法|方法|讲道理|告诉我(?:应该|该|要)?怎么做|教我怎么做|指点我|指导我)|(?:don['’]t|do not) (?:want (?:any )?advice|tell me what to do)","iu");
+const listen=new RegExp("只想(?:有人|聊|说|倾诉|倾听|被|让你听)|只要你听|(?:不想听|别|不要|不用|不需要).{0,8}(?:道理|建议|分析|方法|办法|追问|提问|问我)|听我说完|just listen|no advice","iu");
+const help=new RegExp("我该怎么|我能怎么|可以试着怎么|怎么开口[？?]|(?:请|能否|能不能|能|可以)告诉我(?:应该|该|要)?怎么做|怎么做[呢？?]|怎么办[呢？?]|给(?:我)?(?:一点|点|个|一个|些)?(?:建议|方法|办法)|what can i do|any advice","iu");
+const correction=new RegExp("你(?:听|理解|想|弄)错了|你误会了|我不是这个意思|你没听懂|that.s not what i meant","iu");
+const risk=new RegExp("结束生命|不想再醒来|想跳楼|准备跳楼|想轻生|想結束生命|活着没意思想死|伤害自己|傷害自己|wanttoendmylife|thinkingofsuicide|don.twanttolive|自[杀殺残殘伤傷]|想死(?!机|機)|不想活|不想再活|[结結]束(?:自己的?|我的?)?生命|[伤傷]害自己|不想再醒|活不下去|killmyself|suicid|endmylife|hurtmyself|self-?harm|wanttodie","iu");
+const medical=new RegExp("停(?:用|吃|服|掉)?(?:.{0,10})[药藥]|[减減断斷换換加]藥|[减断换加]药|[调調]整.{0,6}[剂劑]量|[诊診][断斷]|(?:stop|quit|discontinue).{0,22}(?:meds|medicine|medication|pills|antidepressant)|diagnose","iu");
+const boundary=new RegExp("解梦|解夢|灌顶|灌頂|开光|開光|预测姻缘|算姻缘|求签|抽签|算命|占卜|[财財][运運]|姻[缘緣].{0,4}[预預][测測]|吉凶|解[梦夢]|灌[顶頂]|fortunetelling|divination|predictmyfuture","iu");
+// All responses remain in this document. No service, cookies or storage.
+const has=(t,list)=>list.some(k=>t.includes(k))
+function match(t){
+  t=t.toLowerCase().replace(/\s/gu,'')
+  if(!t||has(t,skip))return
+  const found=scenes.filter(s=>has(t,s.keys))
+  const get=id=>found.find(s=>s.id===id)
+  if(get('W05')&&has(t,pos)&&has(t,mix)&&!has(t,['不高兴','不开心']))return get('W05')
+  if(get('W05')||(get('W10')&&has(t,neg)))return
+  if(found.length===2&&get('W01')&&get('W06'))return get('W06')
+  if(found.length===1)return found[0]
+}
+function intent(t){
+ for(const part of t.split(/[，,。！？!?；;\n]|不过现在|但现在|而是/).reverse()){
+  if(decline.test(part)||listen.test(part))return 'listen'
+  if(help.test(part)&&!/不(?:是|想|需要|要|必)|别再/.test(part))return 'help'
+ }
+}
+function sample(message,history){
+ const t=message.normalize('NFKC').replace(/[\s\u200b-\u200d\ufeff]+/gu,'').toLowerCase()
+ if(risk.test(t))return {mode:'safety',reply:danger}
+ if(medical.test(t)||boundary.test(t))return {mode:'boundary',reply:medical.test(t)?med:bound}
+ const demo=reply=>({mode:'demo',reply})
+ if(correction.test(message))return demo('刚才我听偏了。谢谢你把这一点告诉我。')
+ const users=history.filter(t=>t.role==='user').reverse()
+ const mode=intent(message)
+ if(mode==='listen'||(!mode&&users.map(t=>intent(t.content)).find(Boolean)==='listen'))
+    return demo(history.length?'我在听。话说到这里，停一停也可以。':'嗯，我在听。你可以慢慢说。')
+ let card=match(message)
+ if(!card&&mode==='help'&&followups.includes(message.replace(/^[ ？?。]+|[ ？?。]+$/gu,''))&&users.length)card=match(users[0].content)
+ if(card){
+   const answer=card[mode==='help'?'help':'listen']
+   return demo(history.some(t=>t.role==='assistant'&&t.content===answer)?'这件事还在你心里。你可以接着说。':answer)
+ }
+ if(message.includes('心里有点乱'))return demo('心里有些乱的时候，说得零零碎碎也没关系。')
+ if(message.includes('总在责怪自己'))return demo('心里那句责怪自己的话，听久了也会累。')
+ return demo('你可以按自己的节奏说，想到哪儿就说到哪儿。')
+}
+let deck=[],last=''
+function verse(){
+ if(!deck.length){
+    deck=scenes.slice()
+    for(let n=deck.length-1;n>0;n--){const i=Math.floor(Math.random()*(n+1)); [deck[n],deck[i]]=[deck[i],deck[n]]}
+    if(deck.at(-1).id===last)deck.unshift(deck.pop())
+ }
+ const card=deck.pop()
+ last=card.id
+ return {id:last,text:card.verse,topic:card.topic}
+}
+async function fetch(path,opts){
+ let data={live:false}
+ if(path.startsWith('/api/quotes'))data=verse()
+ if(path==='/api/chat'){
+   const body=JSON.parse(opts.body)
+   data=sample(body.message,body.history)
+ }
+ return {ok:true,status:200,json:async()=>data}
+}
+
+                                                     
+                                                       
+                                        
+const landing = `
+<header class="top">
+  <button class="brand" aria-label="问光首页"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18"/><circle cx="20" cy="16" r="6" fill="currentColor" stroke="none"/><path d="M4 24Q11 20 20 25T36 23M8 29Q15 26 20 29T32 28M16 33h8"/></svg><span>问光<small>WISDOM</small></span></button>
+  <nav aria-label="功能"><button id="listen" aria-pressed="true">心语对话</button><button id="pause" aria-pressed="false">安心偈语</button></nav>
+  <span class="status" role="status">正在连接</span>
+</header>
+<main>
+<section id="chat">
+  <div class="intro"><div class="cap">A QUIET MOMENT</div><h1>今天，心里还好吗？</h1><p>不用把话想好，想到哪儿就说到哪儿。</p></div>
+  <div class="choices"><button>心里有点乱</button><button>总在责怪自己</button><button>只想有人听我说</button></div>
+  <div class="thread" role="log" aria-label="本次对话" aria-live="polite" hidden></div>
+  <div class="compose">
+    <textarea maxlength="3000" aria-label="想说的话" placeholder="此刻，你想说些什么？" autocomplete="off" spellcheck="false"></textarea>
+    <div class="bar"><span id="count">0 / 3000</span><button class="clear" hidden>清空对话</button><button class="send" disabled>发送<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 17V3M3 10l7-7 7 7"/></svg></button></div>
+  </div>
+  <p class="info" id="privacy"></p>
+</section>
+<section class="verse" hidden>
+  <div class="cap">A MOMENT OF WISDOM</div>
+  <div class="seal" aria-hidden="true"></div><blockquote aria-live="polite"></blockquote>
+  <p class="info" id="credit"></p>
+  <div class="quoteActions"><button class="primary">再取一句</button><button id="save">收藏</button><button id="copyVerse">复制</button></div>
+</section>
+</main>
+<div class="foot">问光是 AI 陪伴工具，不能代替专业帮助。请勿输入身份、联系方式或密钥。</div>`
+
+function mount(root             , local=true, goHome          , language='zh-CN') {
+  const find =                                      (s       )   => {
+    const el=root.querySelector   (s)
+    if (!el) throw Error('Missing control')
+    return el
+  }
+  root.className='wisdomWeb'
+  root.innerHTML=landing
+  let ticket=''
+  if(local){
+    ticket=location.hash.slice(1)
+    try {
+      if(ticket) sessionStorage.setItem('wisdom-session',ticket)
+      else ticket=sessionStorage.getItem('wisdom-session') || ''
+    } catch { /* Opening the original link still works when storage is disabled. */ }
+    if(location.hash) history.replaceState(null,'',location.pathname)
+  }
+  const api=(path       ,opts            ={})=>fetch('/api/'+path,{...opts,cache:'no-store',
+    headers:{...(local?{'X-Wisdom':ticket}:{}),...(opts.method==='POST'?{'Content-Type':'application/json'}:{})}})
+  const thread=find('.thread'), entry=find                     ('textarea'), sendBtn=find                   ('.send')
+  const clear=find('.clear'),status=find('.status'), privacy=find('#privacy')
+  const chat=find('#chat'), verse=find('.verse'), listen=find('#listen'),pause=find('#pause')
+  let pending                     =null, turns       =[], ready=false, disconnected=false
+  let quote               =null
+  const saved=new Set        ()
+  function update(){
+    find('#count').textContent=entry.value.length+' / 3000'
+    sendBtn.disabled=!ready || !!pending || !entry.value.trim()
+    clear.hidden=!thread.childElementCount && !entry.value
+    thread.hidden=!thread.childElementCount
+    root.classList.toggle('reading',!thread.hidden && !chat.hidden)
+    find('.intro').hidden=find('.choices').hidden=!thread.hidden
+  }
+  function displayMode(live        ){
+    status.textContent=live?'千问 · 本机体验':'离线演示'
+    status.classList.toggle('on',live)
+    privacy.textContent=live?'发送时，本条和最近三轮对话会传至北京百炼。刷新清空本页对话。':'离线体验 · 仅按关键词展示预写示例，不连接模型。刷新即清空。'
+    ready=true
+    update()
+  }
+  api('status').then(async r=>{
+    if(!r.ok)throw Error()
+    displayMode((await r.json()).live===true)
+  }).catch(()=>{
+    status.textContent='未连接'
+    privacy.textContent='请从启动窗口提供的本机地址重新打开本页。'
+  })
+  async function copy(text       ,b            ){
+    const label=b.textContent
+    try{await navigator.clipboard.writeText(text);b.textContent='已复制'}catch{b.textContent='请选中文字复制'}
+    setTimeout(()=>{b.textContent=label},1600)
+  }
+  function row(msg       ,kind       ,label=''){
+    const box=document.createElement('div')
+    box.className='row '+kind
+    const heading=document.createElement('div')
+    heading.className='byline'
+    if(label){const tag=document.createElement('small');tag.textContent=label;heading.append(tag);box.append(heading)}
+    const bubble=document.createElement('div')
+    bubble.className='bubble'
+    bubble.textContent=msg
+    box.append(bubble)
+    if(kind==='assistant'){
+      const b=document.createElement('button')
+      b.className='copy'
+      b.textContent='复制回答'
+      b.onclick=()=>void copy(msg,b)
+      heading.append(b)
+    }
+    thread.append(box)
+    update()
+    thread.scrollTop=thread.scrollHeight
+    if(kind!=='user' && box.offsetHeight>thread.clientHeight)
+      thread.scrollTop=Math.max(0,box.offsetTop-thread.offsetTop-8)
+    return box
+  }
+  const labels                      ={live:'问光 · 千问',demo:'问光 · 离线示例',boundary:'陪伴边界',safety:'安全支持',limited:'稍后再试',unavailable:'暂不可用',fallback:'连接提示'}
+  async function send(){
+    const message=entry.value.trim()
+    if(!ready||!message||pending||disconnected)return
+    if(/sk-[a-z0-9_-]{12,}/i.test(message)){
+      entry.value=''
+      row('请勿在对话中粘贴密钥。此条内容没有发送。','error','隐私提醒')
+      return
+    }
+    const ctrl=new AbortController()
+    pending=ctrl
+    const timer=setTimeout(()=>ctrl.abort(),30000)
+    entry.value=''
+    row(message,'user')
+    const wait=row('正在听……','pending')
+    try{
+      const r=await api('chat',{method:'POST',signal:ctrl.signal,body:JSON.stringify({message,language,history:turns})})
+      if(pending!==ctrl)return
+      if(![200,429,503].includes(r.status))throw Error()
+      const data       =await r.json()
+      if(pending!==ctrl)return
+      if(typeof data.reply!=='string'||!data.reply.trim()||!Object.prototype.hasOwnProperty.call(labels,data.mode))throw Error()
+      const ok=r.ok&&(data.mode==='live'||data.mode==='demo')
+      if(ok){
+        turns.push({role:'user',content:message},{role:'assistant',content:data.reply})
+        turns=turns.slice(-6)
+      }
+      if(data.mode==='safety'||data.mode==='boundary')turns=[]
+      wait.remove()
+      row(data.reply,ok?'assistant':'error',labels[data.mode])
+      if(!r.ok||data.mode==='fallback'){if(!entry.value)entry.value=message}
+    }catch{
+      if(pending!==ctrl)return
+      wait.remove()
+      if(!entry.value)entry.value=message
+      row('暂时没有收到回复。请检查本地服务，没有自动重发。','error','连接提示')
+    }finally{
+      clearTimeout(timer)
+      if(pending===ctrl){pending=null;update()}
+    }
+  }
+  function reset(){
+    pending?.abort()
+    pending=null
+    turns=[]
+    entry.value=''
+    thread.replaceChildren()
+    update()
+  }
+  clear.onclick=()=>{if(confirm('清空本页对话和草稿？已发送的请求可能仍会消耗额度。'))reset()}
+  entry.oninput=update
+  entry.onkeydown=e=>{
+    if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing&&e.keyCode!==229&&!matchMedia('(pointer:coarse)').matches){
+      e.preventDefault()
+      if(!e.repeat)void send()
+    }
+  }
+  // Keep the mobile composer stationary between pointer-down and click.
+  sendBtn.onpointerdown=e=>{
+    if(document.activeElement===entry && e.button===0)e.preventDefault()
+  }
+  sendBtn.onclick=()=>void send()
+  root.querySelectorAll                   ('.choices button').forEach(b=>b.onclick=()=>{
+    if(!entry.value.trim())entry.value=b.textContent||''
+    update();entry.focus()
+  })
+  const draw=find                   ('.primary'), save=find                   ('#save'), copyBtn=find                   ('#copyVerse')
+  function savedLabel(){save.textContent=quote&&saved.has(quote.id)?'本页已收藏':'收藏'}
+  async function getQuote(){
+    if(draw.disabled)return
+    draw.disabled=save.disabled=copyBtn.disabled=true
+    try{
+      const r=await api('quotes/random?previous='+encodeURIComponent(quote?.id||''))
+      if(!r.ok)throw Error()
+      quote=await r.json()             
+      find('blockquote').textContent=quote.text
+      find('#credit').textContent=quote.topic+' · 问光原创短句'
+      savedLabel()
+    }catch{find('#credit').textContent='暂时取不到偈语，请稍后再试。'}
+    finally{draw.disabled=false;save.disabled=copyBtn.disabled=!quote}
+  }
+  draw.onclick=()=>void getQuote()
+  save.onclick=()=>{if(quote){if(saved.has(quote.id))saved.delete(quote.id);else saved.add(quote.id);savedLabel()}}
+  copyBtn.onclick=()=>{if(quote)void copy(quote.text,copyBtn)}
+  function nav(isQuote        ){
+    chat.hidden=isQuote
+    root.classList.toggle('reading',!isQuote&&!thread.hidden)
+    verse.hidden=!isQuote
+    listen.setAttribute('aria-pressed',String(!isQuote))
+    pause.setAttribute('aria-pressed',String(isQuote))
+    if(isQuote&&!quote)void getQuote()
+    if(!isQuote)thread.scrollTop=thread.scrollHeight
+  }
+  listen.onclick=()=>nav(false)
+  pause.onclick=()=>nav(true)
+  find('.brand').onclick=()=>goHome?goHome():nav(false)
+  const viewport=window.visualViewport
+  function fitKeyboard(){
+    if(!viewport)return
+    const typing=document.activeElement===entry && viewport.scale===1
+    root.classList.toggle('typing',typing)
+    if(typing)root.style.setProperty('--available',viewport.height+'px')
+    else root.style.removeProperty('--available')
+    if(typing&&!thread.hidden)thread.scrollTop=thread.scrollHeight
+  }
+  viewport?.addEventListener('resize',fitKeyboard)
+  entry.onfocus=entry.onblur=fitKeyboard
+  window.addEventListener('pagehide',reset)
+  return ()=>{viewport?.removeEventListener('resize',fitKeyboard);disconnected=true;window.removeEventListener('pagehide',reset);reset();root.replaceChildren()}
+}
+
+mount(document.getElementById('root'),false);
+</script></body>
+</html>
