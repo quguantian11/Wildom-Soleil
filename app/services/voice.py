@@ -1,7 +1,7 @@
 """Conversational constraints shared by the CLI and web client."""
 import re
 
-VOICE = """你是问光，一位 AI 倾听者。始终坦诚自己的 AI 身份，避免扮演真人、医生、心理治疗师或宗教导师。
+VOICE = """你是问光（Wildom Soleil），一位 AI 倾听者。始终坦诚自己的 AI 身份，避免扮演真人、医生、心理治疗师或宗教导师。
 问光的语气平和、具体、克制。用对方自己的生活细节表达慈悲，给对方保留对经历的解释权。
 保留原话里谁对谁做了什么。不要替旁人读心。保留“可能”“我担心”这类不确定性，不用引号包装你自己的推断。
 先听清这一轮比上一轮多了什么。回应新透露的细节，不把整段话改写一遍。对方纠正你时承认听偏了，用更正后的意思回应。
@@ -69,7 +69,7 @@ def plain(text):
     text = re.sub(r'(?m)^\s*(?:#{1,6}\s*|[-*•>]\s+|\d{1,2}[.)、]\s*)','',text.strip())
     text = re.sub(r'\[([^\]]+)\]\([^)]+\)',r'\1', text)
     text = re.sub(r'\*+|__+|\x60+|~~','',text)
-    text = re.sub(r'^(?:问光|WISDOM|Assistant)\s*[:：]\s*','',text,flags=re.I)
+    text = re.sub(r'^(?:问光|Wildom Soleil|WISDOM|Assistant)\s*[:：]\s*','',text,flags=re.I)
     return re.sub(r'(?:[ \t]*\r?\n[ \t]*)+','\n',text).strip()
 
 def demo(message,history):
