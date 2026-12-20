@@ -1,10 +1,31 @@
 # 问光 WISDOM · 东方智慧 AI 陪伴
 
+## 问光开源宣言 · WISDOM Open Source Manifesto
+
+> **让东方智慧跨越语言与文化，成为每个人都能拥有的温暖陪伴。**
+>
+> **Making Eastern wisdom accessible to everyone, everywhere.**
+
+当一个人说“我只想有人听我说”，问光就该放下准备好的建议，听他把话说完。我们希望，来自不同文化、说着不同语言的人，都能在这里感到自己的话被认真听见。
+
+When someone says, “I just want to be heard,” WISDOM should set its advice aside and listen. We want people to feel heard in their own language, wherever they call home.
+
+- **智慧共享 · Share wisdom** — 认真核对出处，尊重不同传统和信仰。Verify sources and respect different traditions and beliefs.
+- **技术开放 · Build in the open** — 公开代码和测试，让每个人都能指出问题、参与改进。Share code and tests so anyone can question a decision or improve it.
+- **慈悲为本 · Listen with compassion** — 尊重当事人对自己经历的理解，给建议前先听听对方想要什么。Let people describe their own experience and ask what they need before offering advice.
+- **长期主义 · Earn trust over time** — 每次更新都守护隐私与尊严，坦诚说明 AI 的能力边界。Protect privacy and dignity with every change. Be honest about what AI can and cannot do.
+
+**开源是问光从一个人推动的产品，走向全球共同建设的第一步。**
+
+What began with one person is now an invitation to build WISDOM together.
+
+[参与共建 / Contribute](CONTRIBUTING.md) · [提出想法 / Open an issue](../../issues/new) · [离线测试 / Tests](TESTS.md)
+
+## 问光 · About WISDOM
+
 **有烦恼可以说。想安静一会儿，可以读一句。**
 
 An open-source AI companion rooted in Eastern wisdom. Talk through a difficult moment or pause with a short reflection. Chinese interface · Local alpha 3.3.0-alpha.1 · [MIT](LICENSE)
-
-[参与共建 / Contribute](CONTRIBUTING.md) · [讨论与反馈 / Issues](../../issues) · [离线测试 / Tests](TESTS.md)
 
 ## 从一句话开始 · Start here
 
@@ -17,14 +38,19 @@ Download **WISDOM-offline.html** and open it locally. The offline preview uses s
 
 ## 一起做什么 · Help us improve
 
-| 方向 | 第一次参与可以做的事 |
-| --- | --- |
-| 中文对话 · Dialogue | 写一组虚构对话，标出回答中哪一句在替用户下结论。 |
-| 英文表达 · Translation | 选一句中文界面文案，提供自然的英文表达并解释语气。 |
-| 移动体验 · Accessibility | 用小屏幕或键盘操作两个入口，记录被遮挡或无法操作的控件。 |
-| 工程 · Engineering | 复现一个问题，补一项离线测试，提交小范围修改。 |
+不写代码也可以参与。欢迎用中文或英文，在 [Issues](../../issues) 里分享一个具体的改进建议。
 
-First-time contributors are welcome. Open an issue with fictional examples or submit a focused pull request. Please keep real conversations, personal data, books and credentials out of public reports.
+You can contribute without writing code. Choose a starting point and share a suggestion in Chinese or English.
+
+| 参与者 | 可以从这里开始 | A first contribution |
+| --- | --- | --- |
+| 程序员 · Developers | 为“用户只想倾诉时停止给建议”补一项离线测试。 | Add a test for a user who asks to be heard without advice. |
+| 设计师 · Designers | 在小屏手机上试着写一段话，检查键盘是否挡住发送按钮。 | Check whether the mobile keyboard covers the Send button. |
+| 翻译者 · Translators | 用你的母语写一句“今天，心里还好吗？”，说说它听起来像谁在问。 | Translate the opening greeting into your language. Who does it sound like? |
+| 佛学研究者 · Buddhist studies researchers | 选一条安心短句，指出可能引起误解的概念，并给出可核对的书目与页码。 | Flag a concept that could be misunderstood and cite an edition and page. |
+| 心理学专业人士 · Psychology professionals | 用虚构对话指出一句过度解读的回应，建议更尊重当事人的说法。 | Use a fictional exchange to flag an assumption and suggest a more respectful reply. |
+
+请只使用虚构案例，不要公开真实对话、个人信息、整本书稿或密钥。Use fictional examples only. Keep real conversations, personal data, full manuscripts and credentials private.
 
 ## 在本机运行 · Local development
 
