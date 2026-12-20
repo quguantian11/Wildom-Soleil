@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="none">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#faf8f2"/><stop offset=".42" stop-color="#fff1da"/><stop offset=".65" stop-color="#eee6d7"/><stop offset="1" stop-color="#fcf9f3"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#ffce8f" stop-opacity=".72"/><stop offset="1" stop-color="#ffd3a2" stop-opacity="0"/></radialGradient>
+<linearGradient id="sun" x2=".2" y2="1"><stop stop-color="#dd864e"/><stop offset="1" stop-color="#f9cb92"/></linearGradient>
+<linearGradient id="haze" x2="0" y2="1"><stop stop-color="#fcf6e9" stop-opacity="0"/><stop offset=".49" stop-color="#fcf6e9" stop-opacity=".55"/><stop offset=".68" stop-color="#fbf8f1" stop-opacity=".98"/><stop offset="1" stop-color="#fbf8f1"/></linearGradient>
+<linearGradient id="mist" x2="1" y2="0"><stop stop-color="#fff8ed" stop-opacity="0"/><stop offset=".5" stop-color="#fff8ed" stop-opacity=".96"/><stop offset="1" stop-color="#fff8ed" stop-opacity="0"/></linearGradient>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".58" numOctaves="3" stitchTiles="stitch"/></filter>
+<filter id="rough" x="-8%" width="116%" y="-8%" height="116%"><feTurbulence type="fractalNoise" baseFrequency=".016 .042" numOctaves="5" seed="12" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="18" xChannelSelector="R" yChannelSelector="G"/></filter>
+<radialGradient id="veil"><stop stop-color="#fff8ed" stop-opacity=".93"/><stop offset="1" stop-color="#fff8ed" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<ellipse cx="1240" cy="329" rx="440" ry="312" fill="url(#glow)"/>
+
+<g filter="url(#rough)">
+<path fill="#dbc3a5" opacity=".48" d="M-30 264L34 279 95 257 134 289 190 292 255 341 293 331 339 369 445 392 540 458 708 468 868 468 970 413 1002 427 1101 367 1140 379 1280 353 1302 314 1388 301 1460 232 1510 250 1625 173V675H-30Z"/>
+<path fill="#849596" opacity=".38" d="M-30 320L64 290 134 333 165 346 209 345 292 398 342 403 435 456 579 494 740 502 967 474 1061 465 1192 406 1270 420 1378 342 1422 354 1544 270 1640 315V690H-30Z"/>
+<rect y="310" width="1600" height="240" fill="url(#haze)"/>
+<path fill="#758a8c" opacity=".57" d="M-30 301L57 342 110 395 182 399 236 445 298 462 342 489 440 514 515 537 712 562 999 540 1164 499 1264 453 1350 463 1392 419 1455 403 1520 332 1560 351 1625 308V705H-30Z"/>
+<rect y="384" width="1600" height="215" fill="url(#haze)"/>
+<path fill="#405c64" opacity=".67" d="M-30 390L46 412 83 458 134 451 191 481 260 527 339 538 421 584 545 621 908 641 1170 576 1289 555 1375 496 1418 502 1462 465 1530 445 1620 364V730H-30Z"/>
+<path fill="#354e53" opacity=".6" d="M-20 428L57 478 101 513 143 530 176 564 250 586 282 641 422 684 638 733 1108 680 1275 639 1410 564 1498 541 1529 515 1624 445V765H-20Z"/>
+</g>
+<rect y="363" width="1600" height="537" fill="url(#haze)"/>
+
+<ellipse cx="800" cy="485" rx="670" ry="300" fill="url(#veil)"/>
+<path fill="none" stroke="#625d4e" stroke-width="2" stroke-linecap="round" d="M284 288q9 0 14 7 1-9 12-13m-57 31q6 1 9 5 1-6 7-8m65-45q6 1 8 5 2-6 7-8"/>
+<rect width="1600" height="900" filter="url(#grain)" opacity=".085"/>
+</svg>
