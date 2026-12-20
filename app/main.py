@@ -6,7 +6,7 @@ from fastapi.responses import FileResponse
 from pathlib import Path
 from app.api.routes import router
 ROOT=Path(__file__).resolve().parents[1]
-app=FastAPI(title='问光 WISDOM API',version='3.3.0-alpha.1')
+app=FastAPI(title='问光 Wildom Soleil API',version='3.3.0-alpha.1')
 @app.get('/api/status')
 def status():
  import os
