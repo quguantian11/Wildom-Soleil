@@ -1,3 +1,5 @@
+<img src="./Wildom-Soleil.svg" width="92" height="92" alt="Wildom Soleil · 问光日轮" />
+
 # Wildom Soleil · 问光 · 东方智慧 AI 陪伴
 
 ## 问光开源宣言 · Wildom Soleil Open Source Manifesto
