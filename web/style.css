@@ -170,3 +170,6 @@ body:has(.wisdomWeb){margin:0}
 .wisdomWeb .choices button{padding-inline:9px}
 .wisdomWeb .intro h1{font-size:25px}
 }
+
+.wisdomWeb .brand small{white-space:nowrap;font-size:12px;letter-spacing:.12em}
+@media(max-width:720px){.wisdomWeb .brand small{font-size:10px;letter-spacing:.08em}}

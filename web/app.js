@@ -3,7 +3,7 @@
                                         
 const landing = `
 <header class="top">
-  <button class="brand" aria-label="问光首页"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18"/><circle cx="20" cy="16" r="6" fill="currentColor" stroke="none"/><path d="M4 24Q11 20 20 25T36 23M8 29Q15 26 20 29T32 28M16 33h8"/></svg><span>问光<small>WISDOM</small></span></button>
+  <button class="brand" aria-label="问光 Wildom Soleil 首页"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18"/><circle cx="20" cy="16" r="6" fill="currentColor" stroke="none"/><path d="M4 24Q11 20 20 25T36 23M8 29Q15 26 20 29T32 28M16 33h8"/></svg><span>问光<small>Wildom Soleil</small></span></button>
   <nav aria-label="功能"><button id="listen" aria-pressed="true">心语对话</button><button id="pause" aria-pressed="false">安心偈语</button></nav>
   <span class="status" role="status">正在连接</span>
 </header>
@@ -19,7 +19,7 @@ const landing = `
   <p class="info" id="privacy"></p>
 </section>
 <section class="verse" hidden>
-  <div class="cap">A MOMENT OF WISDOM</div>
+  <div class="cap">A MOMENT OF STILLNESS</div>
   <div class="seal" aria-hidden="true"></div><blockquote aria-live="polite"></blockquote>
   <p class="info" id="credit"></p>
   <div class="quoteActions"><button class="primary">再取一句</button><button id="save">收藏</button><button id="copyVerse">复制</button></div>
