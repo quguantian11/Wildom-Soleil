@@ -18,7 +18,7 @@ def settings():
         os.environ.pop(name,None)
     if not sys.stdin.isatty() or not sys.stdout.isatty():
         sys.exit('需要本人使用本机终端。')
-    print('问光 WISDOM ｜ 本机网页体验')
+    print('问光 Wildom Soleil ｜ 本机网页体验')
     print('直接按回车：离线演示，不连接模型。')
     print('输入 CHAT6：允许问光在本机网页调用北京百炼 qwen3.7-plus。')
     print('每次将发送当前内容和最近三轮对话，请避免隐私信息。')

@@ -1,8 +1,8 @@
 @echo off
 setlocal EnableExtensions DisableDelayedExpansion
-title WISDOM Web - Local
+title Wildom Soleil Web - Local
 set "WISDOM_PY="
-echo WISDOM Web - Checking Python. Do not type a key yet.
+echo Wildom Soleil Web - Checking Python. Do not type a key yet.
 pushd "%~dp0"
 if errorlevel 1 goto folder
 if not exist "web\app.js" goto incomplete
@@ -66,7 +66,7 @@ if errorlevel 1 echo W06 - stopped >>web-startup.txt
 goto end
 :missing
 echo W07 - Python not found >>web-startup.txt
-echo W07 - 请把解压后的 WISDOM-Web 文件夹放在原来成功的 WISDOM-Start-Fix 文件夹旁边。
+echo W07 - 请把解压后的 Wildom Soleil 文件夹放在原来成功的 WISDOM-Start-Fix 文件夹旁边。
 goto end
 :incomplete
 echo W08 - Extract ALL files into a writable folder.

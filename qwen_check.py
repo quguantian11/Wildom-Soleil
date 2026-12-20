@@ -47,7 +47,7 @@ async def once():
     workspace=workspace_id()
     path=Path.home()/'.wisdom-qwen-local'/'holds.db'
     env=config(workspace,path,'')
-    print('\n问光 WISDOM ｜ 单次对话测试')
+    print('\n问光 Wildom Soleil ｜ 单次对话测试')
     print('仅向北京百炼',MODEL,'发送一次问光系统提示和下列模拟文本，消耗模型额度。')
     print(SAMPLE)
     if input('已获授权，确认免费额度有效且用完即停已开启，输入 CONFIRM 继续: ')!='CONFIRM':

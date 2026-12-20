@@ -2,6 +2,8 @@ import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
 import vm from 'node:vm'
 const html=readFileSync('WISDOM-offline.html','utf8')
+assert(html.includes('<title>问光 Wildom Soleil · 心语对话</title>'))
+assert(html.includes('<small>Wildom Soleil</small>'))
 assert(html.includes("connect-src 'none'"))
 const js=html.split('<script>')[1].split('</script>')[0]
 new vm.Script(js)

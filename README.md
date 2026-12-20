@@ -1,6 +1,6 @@
-# 问光 WISDOM · 东方智慧 AI 陪伴
+# Wildom Soleil · 问光 · 东方智慧 AI 陪伴
 
-## 问光开源宣言 · WISDOM Open Source Manifesto
+## 问光开源宣言 · Wildom Soleil Open Source Manifesto
 
 > **让东方智慧跨越语言与文化，成为每个人都能拥有的温暖陪伴。**
 >
@@ -8,7 +8,7 @@
 
 当一个人说“我只想有人听我说”，问光就该放下准备好的建议，听他把话说完。我们希望，来自不同文化、说着不同语言的人，都能在这里感到自己的话被认真听见。
 
-When someone says, “I just want to be heard,” WISDOM should set its advice aside and listen. We want people to feel heard in their own language, wherever they call home.
+When someone says, “I just want to be heard,” Wildom Soleil should set its advice aside and listen. We want people to feel heard in their own language, wherever they call home.
 
 - **智慧共享 · Share wisdom** — 认真核对出处，尊重不同传统和信仰。Verify sources and respect different traditions and beliefs.
 - **技术开放 · Build in the open** — 公开代码和测试，让每个人都能指出问题、参与改进。Share code and tests so anyone can question a decision or improve it.
@@ -17,11 +17,11 @@ When someone says, “I just want to be heard,” WISDOM should set its advice a
 
 **开源是问光从一个人推动的产品，走向全球共同建设的第一步。**
 
-What began with one person is now an invitation to build WISDOM together.
+What began with one person is now an invitation to build Wildom Soleil together.
 
 [参与共建 / Contribute](CONTRIBUTING.md) · [提出想法 / Open an issue](../../issues/new) · [离线测试 / Tests](TESTS.md)
 
-## 问光 · About WISDOM
+## 问光 · About Wildom Soleil
 
 **有烦恼可以说。想安静一会儿，可以读一句。**
 
@@ -29,9 +29,9 @@ An open-source AI companion rooted in Eastern wisdom. Talk through a difficult m
 
 ## 从一句话开始 · Start here
 
-下载 [WISDOM-offline.html](WISDOM-offline.html)，用浏览器打开。无需注册、联网或密钥。试着输入“我总是迁就家人”，接着说“我只想有人听我说”，再试“那我该怎么办？”。
+下载 [Wildom Soleil 离线体验页](WISDOM-offline.html)，用浏览器打开。无需注册、联网或密钥。试着输入“我总是迁就家人”，接着说“我只想有人听我说”，再试“那我该怎么办？”。
 
-Download **WISDOM-offline.html** and open it locally. The offline preview uses scripted Chinese examples. No account or API key is required.
+Download [Wildom Soleil offline](WISDOM-offline.html) and open it locally. The offline preview uses scripted Chinese examples. No account or API key is required.
 
 - **心语对话**  在用户想说话时倾听，在对方主动寻求办法时给一个小选择。用户纠正我们时，以对方的新解释为准。
 - **安心偈语**  从团队创作的短句中随机读一句。没有占卜、吉凶预测或经典原文背书。
@@ -77,6 +77,6 @@ Optional live mode uses a third-party Qwen API. Configure your own Beijing works
 
 ## 致谢 / Acknowledgments
 
-感谢 [East Scholars](https://www.eastscholars.com) 对问光 WISDOM 的大力支持！
+感谢 [East Scholars](https://www.eastscholars.com) 对问光 Wildom Soleil 的大力支持！
 
-We warmly thank [East Scholars](https://www.eastscholars.com) for their generous support of WISDOM.
+We warmly thank [East Scholars](https://www.eastscholars.com) for their generous support of Wildom Soleil.

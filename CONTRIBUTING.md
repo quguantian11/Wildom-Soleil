@@ -1,4 +1,4 @@
-# 欢迎参与问光 · Contributing to WISDOM
+# 欢迎参与问光 · Contributing to Wildom Soleil
 
 欢迎用中文或英文交流。不会编程也能参与。Help us make replies more attentive, less prescriptive, and easier to read.
 
