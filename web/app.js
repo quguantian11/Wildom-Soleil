@@ -3,7 +3,7 @@
                                         
 const landing = `
 <header class="top">
-  <button class="brand" aria-label="问光 Wildom Soleil 首页"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18"/><circle cx="20" cy="16" r="6" fill="currentColor" stroke="none"/><path d="M4 24Q11 20 20 25T36 23M8 29Q15 26 20 29T32 28M16 33h8"/></svg><span>问光<small>Wildom Soleil</small></span></button>
+  <button class="brand" aria-label="问光 Wildom Soleil 首页"><i class="soleil-mark" aria-hidden="true"></i><span>问光<small>Wildom Soleil</small></span></button>
   <nav aria-label="功能"><button id="listen" aria-pressed="true">心语对话</button><button id="pause" aria-pressed="false">安心偈语</button></nav>
   <span class="status" role="status">正在连接</span>
 </header>
