@@ -12,11 +12,10 @@ def stage(line):
 def candidates():
     yield ROOT/'.venv'
     yield ROOT/'.web-venv'
-    for folder in [ROOT.parent, ROOT.parent.parent,Path('D:/工作/问光')]:
+    for folder in [ROOT.parent, ROOT.parent.parent]:
         for n in ('WISDOM-Start-Fix','WISDOM-Console'):
             yield folder/n/'.venv'
             yield folder/n/n/'.venv'
-    yield Path('D:/工作/workbuddy/2026-12-14-21-46-28/问光_WISDOM_V3_2_RC4/WISDOM-V3.2-RC4/.venv')
 
 def python_in(folder):
     return folder/('Scripts/python.exe' if os.name=='nt' else 'bin/python')

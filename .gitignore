@@ -29,3 +29,17 @@ upload/
 review/
 private/
 data/
+*.tsbuildinfo
+frontend_dist/
+*.m4a
+*.mp3
+*.mp4
+*.wav
+*.vtt
+*.srt
+*.xlsx
+*.csv
+*.doc
+*.7z
+*.local.json
+*.local.md

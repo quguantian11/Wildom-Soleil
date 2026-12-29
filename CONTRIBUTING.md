@@ -2,6 +2,21 @@
 
 欢迎用中文或英文交流。不会编程也能参与。Help us make replies more attentive, less prescriptive, and easier to read.
 
+## 可认领的工作 · Starter tasks
+
+先在 [Issues](https://github.com/quguantian11/Wildom-Soleil/issues) 查重，再说明准备处理的范围。一次选择一项，提交时写清依据、结果和未验证的部分。
+
+| 方向 | 可独立完成的任务 | 验收依据 |
+| --- | --- | --- |
+| 题录 / Bibliography | 选一条机构书目，区分作者、讲者、整理者 | 提供公开链接、具体位置和建议的角色 |
+| 校勘 / Editions | 比较同一题名的两种公开版本 | 分别列版本与位置，说明保留分歧的原因，不复制正文 |
+| 工程 / Engineering | 为初筛增加一个不合法输入的回归检查 | 以合成样例证明缺证不会放行 |
+| 设计 / Accessibility | 用键盘在 320 像素宽度查找并收藏题录 | 提交可复现步骤、焦点顺序和已脱敏截图 |
+| 语言 / Translation | 检查一个中英文审核术语 | 标明使用场景和可能歧义 |
+| 心理 / Listening | 用虚构情境比较“想被倾听”和“想听建议” | 标记用户表达的意愿与越界风险，避免提供诊断 |
+
+For research contributions, submit a title, edition, role, public link and locator. Avoid copying source passages. For software changes, include a reproducible synthetic test and explain what it cannot prove. Source checks, product suitability and permissions require separate review.
+
 ## 反馈体验 / Open an issue
 
 打开仓库的 Issues，点 New issue。可直接复制下面四行。Use fictional examples only.
