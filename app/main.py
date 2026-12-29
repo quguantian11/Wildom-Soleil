@@ -6,7 +6,7 @@ from fastapi.responses import FileResponse
 from pathlib import Path
 from app.api.routes import router
 ROOT=Path(__file__).resolve().parents[1]
-app=FastAPI(title='问光 Wildom Soleil API',version='3.3.0-alpha.1')
+app=FastAPI(title='问光 Wildom Soleil API',version='3.3.0-alpha.2')
 @app.get('/api/status')
 def status():
  import os
@@ -14,8 +14,10 @@ def status():
  return {'live':bool(os.getenv('WISDOM_LIVE')=='1' and (llm.local_key or os.getenv('LLM_API_KEY')) and os.getenv('LLM_MODEL') and os.getenv('LLM_BASE_URL'))}
 app.include_router(router,prefix='/api')
 @app.get('/api/health')
-def health(): return {'status':'ok','version':'3.3.0-alpha.1'}
+def health(): return {'status':'ok','version':'3.3.0-alpha.2'}
 DIST=ROOT/'frontend_dist'
+if not DIST.exists():
+ DIST=ROOT/'frontend'/'dist'
 if DIST.exists():
  app.mount('/assets',StaticFiles(directory=DIST/'assets'),name='assets')
  @app.get('/')
