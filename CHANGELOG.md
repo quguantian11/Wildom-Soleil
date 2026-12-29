@@ -1,5 +1,13 @@
 # 版本记录 · Changelog
 
+## Wildom Corpus 0.2.1 · Soleil 3.3.0-alpha.2 · 2026-12-29
+
+- 公开目录现有 11 条书目。首页、共建指南与试用流程改用书名、分册和主题示例。
+- 同步网页和下载包，新增检查，确保网页内嵌的题录与公开目录逐条一致。
+- 本次只调整公开展示，研究规模、审核进度、对话服务与模型配置保持不变。
+
+The public catalogue contains 11 records. Examples now use book titles, volumes and topics. A regression check verifies that the web and offline catalogues match the published data.
+
 ## Wildom Corpus 0.2.0 · Soleil 3.3.0-alpha.2 · 2026-12-29
 
 - 公开 12 条来源题录、分层方法、汇总快照与独立运行的元数据初筛示例。增加署名角色查找和临时收藏。

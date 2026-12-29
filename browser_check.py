@@ -36,14 +36,15 @@ def check():
         p.locator('#work').filter(has_text='心如宝藏').wait_for()
         if '--shots' in sys.argv:p.screenshot(path=f'/tmp/catalog{w}.png',full_page=True)
         p.locator('#after').click()
-        assert p.locator('#person').inner_text()=='沈卫荣'
+        assert '活着即是迈向死亡' in p.locator('#work').inner_text()
+        assert p.locator('#person').inner_text().strip()
         p.locator('#save').click()
         p.locator('#shelf').click()
         assert '共 1 条' in p.locator('#resultCount').inner_text()
         p.locator('#save').click()
         assert p.locator('#reference').is_hidden()
         p.locator('#shelf').click()
-        for query in ('慈城罗珠','慈诚罗珠','family','沈卫荣','侯浩然'):
+        for query in ('慈城罗珠','慈诚罗珠','family','宝性论','修心'):
             p.locator('#query').fill(query)
             assert p.locator('#reference').is_visible()
             assert p.evaluate('document.body.scrollWidth<=innerWidth')

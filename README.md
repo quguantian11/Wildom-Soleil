@@ -7,7 +7,7 @@ Making Eastern wisdom accessible to everyone, everywhere.</p>
 
 ## 我们是谁
 
-**问光 Wildom Soleil** 是一个把东方智慧、现代心理学与人工智能结合起来的开源研发项目。 我们从自己学佛时遇到的困惑出发，想让普通人更容易查清一句话的来历，也希望人在遇到难处时，能有一个说完心里话的地方。
+**问光 Wildom Soleil** 是一个把东方智慧、现代心理学与人工智能结合起来的开源研发项目。我们从自己学佛时遇到的困惑出发，想让普通人更容易查清一句话的来历，也希望人在遇到难处时，能有一个说完心里话的地方。
 
 我们以利他为初心，秉持利美精神，尊重不同传统和不同读法。问光提供学习与日常倾听，不能替代专业诊疗或紧急援助。
 
@@ -23,15 +23,15 @@ Making Eastern wisdom accessible to everyone, everywhere.</p>
 
 | 项目 | 要解决的问题 | 现在可以体验 |
 | --- | --- | --- |
-| **Corpus** 智慧语料库 | 一句话出自哪部书、哪一版、哪一页？ | [查作者、讲者、分册与刊载出处](docs/catalog.md) |
+| **Corpus** 智慧语料库 | 一句话出自哪部书、哪一版、哪一页？ | [查书名、分册与出版信息](docs/catalog.md) |
 | **Studio** 审核工具 | 署名有误、上下文不全或许可不明时，怎样及时发现？ | [运行元数据初筛示例](corpus/README.md)，完整工作台仍在内部验证 |
 | **Soleil** 用户应用 | 怎样让查证和倾听都更方便？ | 搜索并收藏题录，体验中文对话。离线版使用预写示例，本机版可另行接入模型 |
 
 ## 我们怎样查证一句话
 
-**先分清谁在说，再判断能否引用。** 例如，慈诚罗珠堪布《心如宝藏——达摩四论释义》里既有原论，也有讲解。引用论句，要回到所引论书。介绍堪布的理解，要标明讲解所在的分册与位置。
+**先辨明一段话出自哪里，再判断能否引用。** 以《心如宝藏——达摩四论释义》为例，书中既有原论，也有当代讲解。引用论句，要回查原论的版本和位置。介绍讲解，要标明相应的分册、页码和上下文。
 
-再看[《汉藏佛教视域中的观音崇拜和修持（上）》](https://www.thepaper.cn/newsDetail_forward_19328962)。沈卫荣老师主讲，侯浩然整理。讲授日期和刊载日期也不同。我们在来源说明中分别记录两种署名和两个日期，方便读者核对。
+还要看版本。比如《慧灯之光》第十一、十二册在我们整理的材料中合为一个文件。查到合本里的某一段，还要核对它属于哪一册。书目能指路，正式引用仍须查回底本。
 
 | 四层来源 | 要核对什么 | 首批待审 |
 | --- | --- | ---: |
@@ -48,7 +48,7 @@ Making Eastern wisdom accessible to everyone, everywhere.</p>
 
 ### 资料从哪里来
 
-**2026 年 12 月 29 日 · [Corpus v0.2.0](https://github.com/quguantian11/Wildom-Soleil/releases/tag/corpus-v0.2.0) · Soleil 3.3.0-alpha.2**
+**2026 年 12 月 29 日 · [Corpus v0.2.1](https://github.com/quguantian11/Wildom-Soleil/releases/tag/corpus-v0.2.1) · Soleil 3.3.0-alpha.2**
 
 团队保存的 10 个研究资料包共含 3,454 个文件，包括分册、转录和影像等，同一部作品可能对应多个文件。其中，中文目录整理了 **17 份底稿、2,242,386 个汉字、18 个主题**，建立 **4,215 条**可回查原段的定位记录。
 
@@ -63,7 +63,7 @@ Making Eastern wisdom accessible to everyone, everywhere.</p>
 | **合计** | **17 份** | **4,215 条** |
 
 - **查证进度**　已做 19 组文献对读、50 处注疏定位。首批 100 条候选仍待复核，获准公开引用 0 条，用于训练 0 条。各项统计有交叉，不能累加。
-- **公开范围**　[12 条公开题录](docs/catalog.md)包括慈诚罗珠堪布的分册信息、沈卫荣老师的公开讲座，以及宗萨钦哲仁波切、索达吉堪布的出版与机构页面。题录用于查找出处。列名不代表本人参与或推荐问光。
+- **公开范围**　[11 条公开题录](docs/catalog.md)提供书名、分册、主题及出版机构链接，供读者查找来源。书目中的署名只用于文献归属，不代表项目合作或推荐。
 - **暂未开放**　书稿全文、录音、逐条内部索引、个人对话、评测答案和模型权重均未随代码发布。安心偈语待核，旧随机引文接口返回 HTTP 404。详见[统计依据](docs/verification.json)。
 
 ## 接下来做什么
@@ -102,7 +102,7 @@ Making Eastern wisdom accessible to everyone, everywhere.</p>
 
 ## 两分钟上手
 
-1. 保存[离线体验页](https://github.com/quguantian11/Wildom-Soleil/raw/refs/heads/main/WISDOM-offline.html)，用浏览器打开，无需账号或密钥。在「来源目录」搜“慈诚罗珠”，再依次搜“沈卫荣”和“侯浩然”，观察同一篇讲座的两种署名。可以复制题录或临时收藏，刷新后清空。
+1. 保存[离线体验页](https://github.com/quguantian11/Wildom-Soleil/raw/refs/heads/main/WISDOM-offline.html)，用浏览器打开，无需账号或密钥。在「来源目录」搜“心如宝藏”核对分册，再搜“修心”比较相关书目。可以复制题录或临时收藏，刷新后清空。
 2. 在「心语对话」用虚构情境输入“我总是迁就家人”，再说“我只想有人听我说”。离线回复是预写示例，不能用作引文。
 3. 试用审核工具时，在[源码包](https://github.com/quguantian11/Wildom-Soleil/raw/refs/heads/main/WISDOM-Community.zip)解压后的项目根目录运行 `python -m corpus.preflight corpus/example.json`。示例故意缺少展示许可，预期返回 `hold` 和退出码 1。[查看检查结果说明](corpus/README.md)。
 
@@ -146,7 +146,7 @@ What began with one person is now an invitation to build Wildom Soleil together.
 
 **How we work.** Corpus tracks editions and locations. Studio helps reviewers separate canonical texts, treatises, contemporary teachings and academic research. A checker flags gaps. People review attribution, context and permissions before publication. Soleil brings reading and listening into one app. Our [offline demo](https://github.com/quguantian11/Wildom-Soleil/raw/refs/heads/main/WISDOM-offline.html) uses scripted Chinese conversations.
 
-**Progress and priorities.** Our 17 internal Chinese source files contain 2,242,386 Han characters. We have indexed 4,215 passages and shared [12 bibliographic records](docs/catalog.md). All 100 pilot candidates still await review. No quotation is cleared for public display. We are seeking more primary sources and published research, testing the review process and evaluating how live responses respect a listener's wishes.
+**Progress and priorities.** Our 17 internal Chinese source files contain 2,242,386 Han characters. We have indexed 4,215 passages and shared [11 bibliographic records](docs/catalog.md). All 100 pilot candidates still await review. No quotation is cleared for public display. We are seeking more primary sources and published research, testing the review process and evaluating how live responses respect a listener's wishes.
 
 **Join us.** Scholars and librarians can check a reference. Psychology professionals can critique a fictional reply. Translators can compare two terms. Developers, designers and readers can report a reproducible problem. [Choose a task](CONTRIBUTING.md) or [open an issue](https://github.com/quguantian11/Wildom-Soleil/issues/new/choose). For partnerships or permissions, contact **Ray** at [309134026@qq.com](mailto:309134026@qq.com).
 
