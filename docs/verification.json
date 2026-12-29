@@ -1,5 +1,5 @@
 {
-  "corpus_version": "0.2.0",
+  "corpus_version": "0.2.1",
   "as_of": "2026-12-29",
   "scope": "Aggregate internal audit snapshot. No underlying texts are included.",
   "source_archive": {"packages": 10, "files": 3454},
@@ -21,7 +21,7 @@
     "released": 0,
     "trained": 0
   },
-  "public_edition": {"bibliographic_entries": 12, "approved_quotes": 0},
+  "public_edition": {"bibliographic_entries": 11, "approved_quotes": 0},
   "target_per_layer": 100,
   "live_retrieval_enabled": false
 }

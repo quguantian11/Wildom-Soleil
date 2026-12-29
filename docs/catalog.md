@@ -1,13 +1,14 @@
-# 问光公开题录 · Public bibliography
+# 问光公开书目 · Public bibliography
 
-公开版收录 12 条书目或篇目，保留作者、讲者、编者与整理者的区别。书目只用于找书、找原刊。题录不表示受列人员参与或推荐本项目。网页链接不代表获得了转载、训练或商用许可。
+这里有 11 条题录，可按书名、分册和主题查找。署名用于区分原著、讲解与编选。列入书目不表示相关人员参与或推荐本项目，也不授予转载、训练或商用许可。
 
-Twelve discovery records, with no excerpts. Listing a work implies neither endorsement nor permission to reuse the text. The offline viewer makes no requests to publishers.
+Eleven bibliographic records, without excerpts. Attribution identifies the source. It implies neither endorsement nor permission to reuse the text. The offline viewer makes no requests to publishers.
 
-## 从两条记录开始 · Two examples
+## 怎样查一条书目 · A starting point
 
-- 慈诚罗珠堪布《心如宝藏——达摩四论释义》上、下册。引用论句时要查原论与版本。介绍讲解时要标明讲者及分册。此处仅列题名。
-- [《汉藏佛教视域中的观音崇拜和修持（上）》](https://www.thepaper.cn/newsDetail_forward_19328962)。沈卫荣主讲，侯浩然整理。2022 年 7 月 14 日讲授，8 月 6 日刊载于澎湃新闻。按原刊署名区分讲者与整理者。
+**《心如宝藏——达摩四论释义》上、下册**　先核对分册，再区分所引论句和当代讲解。引用论句时要回查原论。此处仅列书名和分册信息，具体署名见[题录数据](catalog.json)。
+
+还可以在体验页搜索“修心”，对照修心七要和修心八颂的相关书目。主题相近的作品需要分别确认底本。
 
 ## 出版与机构页面 · Publisher and institutional pages
 
