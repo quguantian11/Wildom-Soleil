@@ -1,6 +1,15 @@
-# 问光资料目录 · 2026-12-20
+# 问光公开题录 · Public bibliography
 
-仅登记官方页面。部分为讲释或编选，未导入外部全文。
+公开版收录 12 条书目或篇目，保留作者、讲者、编者与整理者的区别。书目只用于找书、找原刊。题录不表示受列人员参与或推荐本项目。网页链接不代表获得了转载、训练或商用许可。
+
+Twelve discovery records, with no excerpts. Listing a work implies neither endorsement nor permission to reuse the text. The offline viewer makes no requests to publishers.
+
+## 从两条记录开始 · Two examples
+
+- 慈诚罗珠堪布《心如宝藏——达摩四论释义》上、下册。引用论句时要查原论与版本。介绍讲解时要标明讲者及分册。此处仅列题名。
+- [《汉藏佛教视域中的观音崇拜和修持（上）》](https://www.thepaper.cn/newsDetail_forward_19328962)。沈卫荣主讲，侯浩然整理。2022 年 7 月 14 日讲授，8 月 6 日刊载于澎湃新闻。按原刊署名区分讲者与整理者。
+
+## 出版与机构页面 · Publisher and institutional pages
 
 - 宗萨钦哲仁波切 [《活着即是迈向死亡》](https://siddharthasintent.org/publications/chs-living-is-dying/?lang=zh-hans)　生死与陪伴。中英文版本入口
 - 宗萨钦哲仁波切 [毒药就是解药](https://siddharthasintent.org/publications/chs-poison-is-medicine/?lang=zh-hans)　师生关系与边界。中英文版本入口
@@ -13,8 +22,6 @@
 - 索达吉堪布 [Khenpo’s Diamond — Living with Wisdom, Volume II](https://www.khenposodargye.org/books/ebooks/khenpos-diamond-living-with-wisdom-volume-ii/)　教言汇编卷二，需逐条核署名
 - 索达吉堪布 [Life and Spirituality](https://khenposodargye.org/books/ebooks/life-and-spirituality/)　索达吉堪布编，晋美彭措法王教言。中文 PDF 与 EPUB 入口
 
-## 私人资料的核验状态
+[题录数据](catalog.json) · [分层与校核方法](review.md) · [汇总快照](verification.json)
 
-《正见：佛陀的证悟》扫描版共 199 页。按章首页校正原书签，第三章为“一切是空”，第四章为“涅槃超越概念”。旧 TXT 在第二章后段跳到后记，PDF 第 94 页的“那么爱呢？”至第 189 页为补核区间。第 94 页开头与旧稿有重叠。五处旧摘句已目视定位，未做全书 OCR。保留原有 52 条记录，不按页重复计数。
-
-《人间是剧场》278 条用于内部非商用研究。《心如宝藏》上下及《前世今生论》PDF 用于核对现有 TXT。书稿不随工程分发。4,316 是内部审阅条目数，未计作训练样本或模型评测分数。
+如要纠正题录，请在 Issues 写明题名、责任者、公开链接与建议核对的位置。请勿粘贴原文、录音或私人文件。

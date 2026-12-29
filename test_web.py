@@ -87,13 +87,9 @@ class Web(unittest.TestCase):
         self.assertIn('安全规则优先。只倾听',system('en','Just listen.'))
 
     def test_review_hold(self):
-        from app.api.routes import quote_random
-        with patch('app.api.routes.random.choice',side_effect=lambda pool:pool[0]) as choose:
-            quote_random()
-            ids=[row['id'] for row in choose.call_args.args[0]]
-            self.assertNotIn('q035',ids)
-            self.assertEqual(sorted(ids),[f'W{i:02d}' for i in range(1,13)])
-            self.assertEqual(quote_random()['source'],'问光原创短句')
+        from app.services.rehearsal import SCENES
+        self.assertEqual(len(SCENES), 12)
+        self.assertTrue(all(set(scene)=={'id','keys','topic','listen','help'} for scene in SCENES))
 
     def test_indirect_request_to_listen(self):
         first='有时候我觉得，自己活得太累了，什么事情都要考虑别人的感受，却很少有人考虑我的感受。'
@@ -186,10 +182,12 @@ class Web(unittest.TestCase):
         self.assertEqual(self.ask('汇报卡住了')[1]['mode'],'demo')
         self.up.assert_not_called()
     def test_quote(self):
-        a=json.loads(self.request('/api/quotes/random')[1])
-        b=json.loads(self.request('/api/quotes/random?previous='+a['id'])[1])
-        self.assertNotEqual(a['id'],b['id'])
+        for suffix in ('', '?previous=W01'):
+            status, data = self.request('/api/quotes/random'+suffix)
+            self.assertEqual(status, 404)
+            self.assertEqual(json.loads(data), {'detail': 'no_approved_quotes'})
         self.up.assert_not_called()
+
     def test_workspace_required_before_secret(self):
         from qwen_check import workspace_id
         for invalid in ('','https://invalid.test','ws-x.test','sk-test'):

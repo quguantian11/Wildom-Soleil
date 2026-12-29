@@ -1,10 +1,10 @@
 type Turn = {role:'user'|'assistant', content:string}
-type QuoteData = {id:string, text:string, topic:string}
+import catalog from '../../docs/catalog.json'
 type Answer = {mode:string,reply:string}
 const landing = `
 <header class="top">
   <button class="brand" aria-label="问光 Wildom Soleil 首页"><i class="soleil-mark" aria-hidden="true"></i><span>问光<small>Wildom Soleil</small></span></button>
-  <nav aria-label="功能"><button id="listen" aria-pressed="true">心语对话</button><button id="pause" aria-pressed="false">安心偈语</button></nav>
+  <nav aria-label="功能"><button id="listen" aria-pressed="true">心语对话</button><button id="pause" aria-pressed="false">来源目录</button></nav>
   <span class="status" role="status">正在连接</span>
 </header>
 <main>
@@ -18,16 +18,30 @@ const landing = `
   </div>
   <p class="info" id="privacy"></p>
 </section>
-<section class="verse" hidden>
-  <div class="cap">A MOMENT OF STILLNESS</div>
-  <div class="seal" aria-hidden="true"></div><blockquote aria-live="polite"></blockquote>
-  <p class="info" id="credit"></p>
-  <div class="quoteActions"><button class="primary">再取一句</button><button id="save">收藏</button><button id="copyVerse">复制</button></div>
+<section class="bibliography" aria-label="来源目录" hidden>
+  <div class="cap">SOURCE CATALOGUE</div>
+  <h1>从出处读起</h1>
+  <p class="info">安心偈语正在核校。你可以先查书名、讲者和整理者。</p>
+  <div class="lookup">
+    <input id="query" type="search" aria-label="按书名或人物查找" placeholder="搜索书名或人物" maxlength="120" autocomplete="off">
+    <button id="shelf" aria-pressed="false">本页收藏</button>
+  </div>
+  <div id="resultCount" role="status"></div>
+  <article id="reference">
+    <div id="person"></div>
+    <h2 id="work"></h2>
+    <p id="note"></p>
+    <p id="visibility"></p>
+    <div class="quoteActions">
+      <button id="before">上一条</button><button id="after">下一条</button>
+      <button id="save">收藏</button><button id="copyRef">复制题录</button>
+    </div>
+  </article>
 </section>
 </main>
 <div class="foot">问光是 AI 陪伴工具，不能代替专业帮助。请勿输入身份、联系方式或密钥。</div>`
 
-export function mount(root: HTMLElement, local=true, goHome?:()=>void, language='zh-CN') {
+export function mount(root: HTMLElement, local=true, goHome?:()=>void, language='zh-CN', startInCatalog=false) {
   const find = <T extends HTMLElement = HTMLElement>(s:string):T => {
     const el=root.querySelector<T>(s)
     if (!el) throw Error('Missing control')
@@ -48,9 +62,8 @@ export function mount(root: HTMLElement, local=true, goHome?:()=>void, language=
     headers:{...(local?{'X-Wisdom':ticket}:{}),...(opts.method==='POST'?{'Content-Type':'application/json'}:{})}})
   const thread=find('.thread'), entry=find<HTMLTextAreaElement>('textarea'), sendBtn=find<HTMLButtonElement>('.send')
   const clear=find('.clear'),status=find('.status'), privacy=find('#privacy')
-  const chat=find('#chat'), verse=find('.verse'), listen=find('#listen'),pause=find('#pause')
+  const chat=find('#chat'), bibliography=find('.bibliography'), listen=find('#listen'),pause=find('#pause')
   let pending:AbortController|null=null, turns:Turn[]=[], ready=false, disconnected=false
-  let quote:QuoteData|null=null
   const saved=new Set<string>()
   function update(){
     find('#count').textContent=entry.value.length+' / 3000'
@@ -164,41 +177,66 @@ export function mount(root: HTMLElement, local=true, goHome?:()=>void, language=
   sendBtn.onpointerdown=e=>{
     if(document.activeElement===entry && e.button===0)e.preventDefault()
   }
+  clear.onpointerdown=sendBtn.onpointerdown
   sendBtn.onclick=()=>void send()
   root.querySelectorAll<HTMLButtonElement>('.choices button').forEach(b=>b.onclick=()=>{
     if(!entry.value.trim())entry.value=b.textContent||''
     update();entry.focus()
   })
-  const draw=find<HTMLButtonElement>('.primary'), save=find<HTMLButtonElement>('#save'), copyBtn=find<HTMLButtonElement>('#copyVerse')
-  function savedLabel(){save.textContent=quote&&saved.has(quote.id)?'本页已收藏':'收藏'}
-  async function getQuote(){
-    if(draw.disabled)return
-    draw.disabled=save.disabled=copyBtn.disabled=true
-    try{
-      const r=await api('quotes/random?previous='+encodeURIComponent(quote?.id||''))
-      if(!r.ok)throw Error()
-      quote=await r.json() as QuoteData
-      find('blockquote').textContent=quote.text
-      find('#credit').textContent=quote.topic+' · 问光原创短句'
-      savedLabel()
-    }catch{find('#credit').textContent='暂时取不到偈语，请稍后再试。'}
-    finally{draw.disabled=false;save.disabled=copyBtn.disabled=!quote}
+  const query=find<HTMLInputElement>('#query')
+  const shelf=find('#shelf'), save=find('#save'), cite=find('#copyRef')
+  const fold=(s:string)=>s.normalize('NFKC').toLowerCase().replace(/\s/g,'').replace(/慈城罗珠/g,'慈诚罗珠')
+  let selected=0, onlySaved=false
+  let matches=catalog
+  function renderCatalog(){
+    const keyword=fold(query.value || '')
+    matches=catalog.filter(work=>(!onlySaved || saved.has(work.title)) &&
+      fold(work.collection+work.title+work.note).includes(keyword))
+    selected=matches.length?(selected+matches.length)%matches.length:0
+    shelf.setAttribute('aria-pressed',String(onlySaved))
+    shelf.textContent=onlySaved?'返回全部':'本页收藏 · '+saved.size
+    const work=matches[selected]
+    find('#reference').hidden=!work
+    find('#resultCount').textContent=work?
+      '第 '+(selected+1)+' 条 / 共 '+matches.length+' 条':
+      onlySaved && saved.size===0?'本页暂无收藏。返回全部，即可收藏题录。':'没有匹配的题录，请换一个关键词。'
+    if(!work)return
+    find('#work').textContent=work.title
+    find('#person').textContent=work.collection
+    find('#note').textContent=work.note
+    find('#visibility').textContent=work.status
+    save.textContent=saved.has(work.title)?'取消收藏':'收藏'
+    save.setAttribute('aria-pressed',String(saved.has(work.title)))
+    for(const key of ['#before','#after'])find<HTMLButtonElement>(key).disabled=matches.length<2
   }
-  draw.onclick=()=>void getQuote()
-  save.onclick=()=>{if(quote){if(saved.has(quote.id))saved.delete(quote.id);else saved.add(quote.id);savedLabel()}}
-  copyBtn.onclick=()=>{if(quote)void copy(quote.text,copyBtn)}
-  function nav(isQuote:boolean){
-    chat.hidden=isQuote
-    root.classList.toggle('reading',!isQuote&&!thread.hidden)
-    verse.hidden=!isQuote
-    listen.setAttribute('aria-pressed',String(!isQuote))
-    pause.setAttribute('aria-pressed',String(isQuote))
-    if(isQuote&&!quote)void getQuote()
-    if(!isQuote)thread.scrollTop=thread.scrollHeight
+  query.oninput=()=>{selected=0;renderCatalog()}
+  shelf.onclick=()=>{query.value='';selected=0;onlySaved=!onlySaved;renderCatalog()}
+  find('#before').onclick=()=>{selected--;renderCatalog()}
+  find('#after').onclick=()=>{selected++;renderCatalog()}
+  save.onclick=()=>{
+    const work=matches[selected]
+    if(!work)return
+    if(saved.has(work.title))saved.delete(work.title)
+    else saved.add(work.title)
+    renderCatalog()
+  }
+  cite.onclick=()=>{
+    const item=matches[selected]
+    if(item)void copy([item.title,item.collection,item.note,item.status,item.url].filter(Boolean).join(' · '),cite)
+  }
+  function nav(showCatalog:boolean){
+    chat.hidden=showCatalog
+    root.classList.toggle('reading',!showCatalog&&!thread.hidden)
+    bibliography.hidden=!showCatalog
+    listen.setAttribute('aria-pressed',String(!showCatalog))
+    pause.setAttribute('aria-pressed',String(showCatalog))
+    if(showCatalog)renderCatalog()
+    else thread.scrollTop=thread.scrollHeight
   }
   listen.onclick=()=>nav(false)
   pause.onclick=()=>nav(true)
   find('.brand').onclick=()=>goHome?goHome():nav(false)
+  if(startInCatalog)nav(true)
   const viewport=window.visualViewport
   function fitKeyboard(){
     if(!viewport)return

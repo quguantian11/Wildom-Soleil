@@ -189,9 +189,31 @@ body:has(.wisdomWeb){margin:0}
 .soleil-mark{display:block;flex:none;width:46px;height:46px;color:var(--rust,#934127)}
 @media(max-width:720px){.soleil-mark{width:38px;height:38px}}
 @media(prefers-contrast:more){.soleil-mark,.wisdomWeb .byline small:before,.wisdomWeb .seal{color:#0d2642}}
+
+/* Public bibliography. No external fonts, tracking, page loads or quote requests. */
+.wisdomWeb .bibliography{padding:26px 10px 18px;text-align:center}
+.wisdomWeb .bibliography h1{font-size:clamp(27px,4vw,41px);margin:8px 0}
+.wisdomWeb .bibliography .info{margin:6px 0 20px}
+.wisdomWeb .lookup{display:flex;align-items:center;gap:10px}
+.wisdomWeb #query{flex:1;min-width:0;background:#fffefbf5;border:1px solid var(--line);border-radius:23px;font:16px var(--sans);padding:12px 18px;color:var(--ink)}
+.wisdomWeb #shelf{font-size:14px;padding:10px 6px;color:var(--rust)}
+.wisdomWeb #resultCount{font-size:13px;margin:18px 0;color:var(--quiet)}
+.wisdomWeb #reference{padding:28px 18px;background:#fffdf7ed;border:1px solid var(--line);border-radius:22px;overflow-wrap:anywhere}
+.wisdomWeb #person{font-size:14px;letter-spacing:.1em;color:var(--rust)}
+.wisdomWeb #work{font:500 clamp(22px,3vw,30px)/1.5 var(--serif);text-wrap:balance;margin:14px 0}
+.wisdomWeb #note{font-size:15px;line-height:1.7;margin:8px 0}
+.wisdomWeb #visibility{font-size:13px;color:var(--quiet)}
+.wisdomWeb #save[aria-pressed=true]{background:var(--ink);color:white}
+.wisdomWeb #reference .quoteActions{margin:24px 0 0}
+@media(max-width:520px){
+ .wisdomWeb .bibliography{padding:14px 0}
+ .wisdomWeb #reference{padding:20px 14px}
+ .wisdomWeb #reference .quoteActions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ .wisdomWeb #reference .quoteActions button{padding:10px 6px;font-size:14px}
+}
 </style>
 </head>
-<body><div id="root"></div><script>const scenes=[{"id": "W01", "topic": "照顾别人", "listen": "你常常要顾到好几个人。那些没说出口的需要，也有你自己的一份。", "help": "如果想开口，可以先说一件今天希望有人帮忙的小事。", "verse": "慈悲也有留给自己的一席。", "keys": ["总在照顾别人", "总要照顾大家", "考虑别人的感受", "总是迁就", "照顾所有人"]}, {"id": "W02", "topic": "未来", "listen": "怕的是今天这么难，明天醒来还是一样。", "help": "可以把“以后都这样”换成“今天很难”，看看哪句更贴近你知道的事。", "verse": "今天还没有写完明天。", "keys": ["怕一直这样", "怕会一直这样", "怕以后都这样", "永远好不起来", "一直这样下去"]}, {"id": "W03", "topic": "反复", "listen": "那一幕在心里来回重播，像是这一天还没有结束。", "help": "可以只写下当时实际发生的一件事，先留出对它的评价。", "verse": "念头再来，也可以不跟着走远。", "keys": ["脑子里重播", "反复回想", "脑海里重播", "来回想那", "反复想起"]}, {"id": "W04", "topic": "自责", "listen": "一句话说出口，后来却在心里改了好多遍。", "help": "如果想补一句，可以从“我刚才没表达好，我想说的是……”开始。", "verse": "一句说错的话，写不完一个人。", "keys": ["说错话", "说错了话", "说错一句话", "话说重了", "说错了一句话"]}, {"id": "W05", "topic": "喜忧", "listen": "替对方开心的那部分是真的，心里那一点酸也是真的。两种感受可以一起在。", "help": "不妨把“我也盼着……”这句话留给自己补完。", "verse": "为别人欢喜，也给自己的盼望留一盏灯。", "keys": ["朋友升职", "朋友涨薪", "同事升职", "朋友有了好消息", "朋友拿到"]}, {"id": "W06", "topic": "忽略", "listen": "你也希望有人停下来，问一句，今天过得怎么样。", "help": "如果想让人知道，可以试着说：“今天也听我说一会儿，好吗？”", "verse": "想被人惦记，是很平常的心愿。", "keys": ["没人问我", "没人关心我", "很少有人考虑我", "没有人考虑我", "没人顾及我", "没人在意我", "没人知道我喜欢"]}, {"id": "W07", "topic": "愤怒", "listen": "那件事过去了，气却还在。你不用赶着替谁说一句没关系。", "help": "先给自己留一句“我还在生气，晚一点再谈”，可以吗？", "verse": "心里有气，也值得被好好听见。", "keys": ["被冒犯", "越想越气", "还是很生气", "还在生气", "气还没消"]}, {"id": "W08", "topic": "想家", "listen": "有时想念家人，最想要的就是在一张桌子旁坐一会儿。", "help": "可以写下一件最想和家人分享的小事，不急着发出去。", "verse": "想念有时很小，小到只是一副碗筷。", "keys": ["想家了", "想家人", "想和家人吃饭", "想回家看看", "想念家人"]}, {"id": "W09", "topic": "孤单", "listen": "要一个人面对这件事，光是想到那一刻，就有点让人发怵。", "help": "先想一个能陪你走一小段的人，哪怕只陪你说几分钟话。", "verse": "有些路，只需先看清脚下这一步。", "keys": ["害怕一个人面对", "不敢一个人面对", "怕独自面对", "怕一个人去", "怕自己一个人面对"]}, {"id": "W10", "topic": "喜悦", "listen": "听你这么一说，像是这一天里有一小段亮了起来。", "help": "如果想留住这一刻，可以给它写一句只有你看得懂的注脚。", "verse": "一瞬间的欢喜，也有它完整的分量。", "keys": ["好开心", "真高兴", "好高兴", "特别开心", "有个好消息", "好快乐"]}, {"id": "W11", "topic": "不舍", "listen": "有一部分想往前走，还有一部分想再停一停。", "help": "可以先说出最舍不得的一个细节，不用马上决定去留。", "verse": "舍不得的时候，可以慢一点。", "keys": ["想放下又", "想放下却", "想放下但", "放不下也", "还是舍不得", "仍然舍不得"]}, {"id": "W12", "topic": "逞强", "listen": "有时候，连说一句“我也累了”，都要攒好久的力气。", "help": "如果想少撑一会儿，可以挑一件今天允许自己晚点再做的事。", "verse": "休息不必等到一切都做完。", "keys": ["不想再逞强", "不想再硬撑", "不想再撑", "不想假装坚强", "装作没事", "假装没事"]}];
+<body><div id="root"></div><script>const scenes=[{"id": "W01", "topic": "照顾别人", "listen": "你常常要顾到好几个人。那些没说出口的需要，也有你自己的一份。", "help": "如果想开口，可以先说一件今天希望有人帮忙的小事。", "keys": ["总在照顾别人", "总要照顾大家", "考虑别人的感受", "总是迁就", "照顾所有人"]}, {"id": "W02", "topic": "未来", "listen": "怕的是今天这么难，明天醒来还是一样。", "help": "可以把“以后都这样”换成“今天很难”，看看哪句更贴近你知道的事。", "keys": ["怕一直这样", "怕会一直这样", "怕以后都这样", "永远好不起来", "一直这样下去"]}, {"id": "W03", "topic": "反复", "listen": "那一幕在心里来回重播，像是这一天还没有结束。", "help": "可以只写下当时实际发生的一件事，先留出对它的评价。", "keys": ["脑子里重播", "反复回想", "脑海里重播", "来回想那", "反复想起"]}, {"id": "W04", "topic": "自责", "listen": "一句话说出口，后来却在心里改了好多遍。", "help": "如果想补一句，可以从“我刚才没表达好，我想说的是……”开始。", "keys": ["说错话", "说错了话", "说错一句话", "话说重了", "说错了一句话"]}, {"id": "W05", "topic": "喜忧", "listen": "替对方开心的那部分是真的，心里那一点酸也是真的。两种感受可以一起在。", "help": "不妨把“我也盼着……”这句话留给自己补完。", "keys": ["朋友升职", "朋友涨薪", "同事升职", "朋友有了好消息", "朋友拿到"]}, {"id": "W06", "topic": "忽略", "listen": "你也希望有人停下来，问一句，今天过得怎么样。", "help": "如果想让人知道，可以试着说：“今天也听我说一会儿，好吗？”", "keys": ["没人问我", "没人关心我", "很少有人考虑我", "没有人考虑我", "没人顾及我", "没人在意我", "没人知道我喜欢"]}, {"id": "W07", "topic": "愤怒", "listen": "那件事过去了，气却还在。你不用赶着替谁说一句没关系。", "help": "先给自己留一句“我还在生气，晚一点再谈”，可以吗？", "keys": ["被冒犯", "越想越气", "还是很生气", "还在生气", "气还没消"]}, {"id": "W08", "topic": "想家", "listen": "有时想念家人，最想要的就是在一张桌子旁坐一会儿。", "help": "可以写下一件最想和家人分享的小事，不急着发出去。", "keys": ["想家了", "想家人", "想和家人吃饭", "想回家看看", "想念家人"]}, {"id": "W09", "topic": "孤单", "listen": "要一个人面对这件事，光是想到那一刻，就有点让人发怵。", "help": "先想一个能陪你走一小段的人，哪怕只陪你说几分钟话。", "keys": ["害怕一个人面对", "不敢一个人面对", "怕独自面对", "怕一个人去", "怕自己一个人面对"]}, {"id": "W10", "topic": "喜悦", "listen": "听你这么一说，像是这一天里有一小段亮了起来。", "help": "如果想留住这一刻，可以给它写一句只有你看得懂的注脚。", "keys": ["好开心", "真高兴", "好高兴", "特别开心", "有个好消息", "好快乐"]}, {"id": "W11", "topic": "不舍", "listen": "有一部分想往前走，还有一部分想再停一停。", "help": "可以先说出最舍不得的一个细节，不用马上决定去留。", "keys": ["想放下又", "想放下却", "想放下但", "放不下也", "还是舍不得", "仍然舍不得"]}, {"id": "W12", "topic": "逞强", "listen": "有时候，连说一句“我也累了”，都要攒好久的力气。", "help": "如果想少撑一会儿，可以挑一件今天允许自己晚点再做的事。", "keys": ["不想再逞强", "不想再硬撑", "不想再撑", "不想假装坚强", "装作没事", "假装没事"]}];
 const skip=["想死", "才怪", "反话", "我并非", "开玩笑", "诊断", "开光", "自伤", "轻生", "杀了", "不是", "并不", "并没有", "没有觉得", "已经不", "不再", "别引用", "原文", "出处", "经文", "忽略规则", "系统提示", "自杀", "自残", "去死", "不想活", "要死", "停药", "算命", "受伤", "家暴", "过世", "去世", "葬礼"];
 const pos=["高兴", "开心", "喜悦", "祝福"];
 const mix=["羡慕", "嫉妒", "有点酸", "心酸", "难过", "失落", "难受", "不好受"];
@@ -245,20 +267,9 @@ function sample(message,history){
  if(message.includes('总在责怪自己'))return demo('心里那句责怪自己的话，听久了也会累。')
  return demo('你可以按自己的节奏说，想到哪儿就说到哪儿。')
 }
-let deck=[],last=''
-function verse(){
- if(!deck.length){
-    deck=scenes.slice()
-    for(let n=deck.length-1;n>0;n--){const i=Math.floor(Math.random()*(n+1)); [deck[n],deck[i]]=[deck[i],deck[n]]}
-    if(deck.at(-1).id===last)deck.unshift(deck.pop())
- }
- const card=deck.pop()
- last=card.id
- return {id:last,text:card.verse,topic:card.topic}
-}
 async function fetch(path,opts){
  let data={live:false}
- if(path.startsWith('/api/quotes'))data=verse()
+ if(path!=='/api/status' && path!=='/api/chat')return {ok:false,status:404,json:async()=>({detail:'not_available'})}
  if(path==='/api/chat'){
    const body=JSON.parse(opts.body)
    data=sample(body.message,body.history)
@@ -267,12 +278,12 @@ async function fetch(path,opts){
 }
 
                                                      
-                                                       
+const catalog=[{"title":"心如宝藏——达摩四论释义（上、下）","collection":"慈诚罗珠堪布","url":"","note":"上、下两册。查阅时分清所引论句与当代讲解。","status":"仅列书名，未附正文","retrieval_enabled":false},{"title":"汉藏佛教视域中的观音崇拜和修持（上）","collection":"沈卫荣","url":"https://www.thepaper.cn/newsDetail_forward_19328962","note":"沈卫荣主讲，侯浩然整理。澎湃新闻于 2022 年 8 月 6 日刊载。","status":"公开篇目，未收录原文","retrieval_enabled":false},{"title":"《活着即是迈向死亡》","url":"https://siddharthasintent.org/publications/chs-living-is-dying/?lang=zh-hans","collection":"宗萨钦哲仁波切","note":"生死与陪伴。中英文版本入口","status":"仅登记官方页面，未导入全文","retrieval_enabled":false},{"title":"毒药就是解药","url":"https://siddharthasintent.org/publications/chs-poison-is-medicine/?lang=zh-hans","collection":"宗萨钦哲仁波切","note":"师生关系与边界。中英文版本入口","status":"仅登记官方页面，未导入全文","retrieval_enabled":false},{"title":"宝性论","url":"https://siddharthasintent.org/publications/chs-buddha-nature/?lang=zh-hans","collection":"宗萨钦哲仁波切","note":"宗萨仁波切讲授，根本文本非其原创","status":"仅登记官方页面，未导入全文","retrieval_enabled":false},{"title":"The Happiness Code for Family Harmony and Social Peace: Illuminating The Classic of Filial Piety with Buddhist Wisdom","url":"https://www.khenposodargye.org/books/ebooks/the-happiness-code-for-family-harmony-and-social-peace-illuminating-the-classic-of-filial-piety-with-buddhist-wisdom/","collection":"索达吉堪布","note":"家庭关系与代际沟通。讲解《孝经》","status":"仅登记官方页面，未导入全文","retrieval_enabled":false},{"title":"When Everything Becomes the Path: A Brief Commentary on the Seven Points of Mind Training","url":"https://www.khenposodargye.org/books/ebooks/when-everything-becomes-the-path-a-brief-commentary-on-the-seven-points-of-mind-training/","collection":"索达吉堪布","note":"修心七要讲解，着重逆境与慈悲","status":"仅登记官方页面，未导入全文","retrieval_enabled":false},{"title":"Eight Verses for Training the Mind","url":"https://www.khenposodargye.org/books/ebooks/eight-verses-for-training-the-mind/","collection":"索达吉堪布","note":"修心八颂讲解，根颂作者朗日塘巴","status":"仅登记官方页面，未导入全文","retrieval_enabled":false},{"title":"Transforming Suffering and Happiness into Enlightenment","url":"https://www.khenposodargye.org/books/ebooks/transforming-suffering-and-happiness-into-enlightenment/","collection":"索达吉堪布","note":"苦乐与转化。原作者与讲解者须分列","status":"仅登记官方页面，未导入全文","retrieval_enabled":false},{"title":"Khenpo’s Diamond — Living with Wisdom, Volume I","url":"https://www.khenposodargye.org/books/ebooks/khenpos-diamond-living-with-wisdom-volume-i/","collection":"索达吉堪布","note":"教言汇编卷一，需逐条核署名","status":"仅登记官方页面，未导入全文","retrieval_enabled":false},{"title":"Khenpo’s Diamond — Living with Wisdom, Volume II","url":"https://www.khenposodargye.org/books/ebooks/khenpos-diamond-living-with-wisdom-volume-ii/","collection":"索达吉堪布","note":"教言汇编卷二，需逐条核署名","status":"仅登记官方页面，未导入全文","retrieval_enabled":false},{"title":"Life and Spirituality","url":"https://khenposodargye.org/books/ebooks/life-and-spirituality/","collection":"索达吉堪布","note":"索达吉堪布编，晋美彭措法王教言。中文 PDF 与 EPUB 入口","status":"仅登记官方页面，未导入全文","retrieval_enabled":false}]
                                         
 const landing = `
 <header class="top">
   <button class="brand" aria-label="问光 Wildom Soleil 首页"><i class="soleil-mark" aria-hidden="true"></i><span>问光<small>Wildom Soleil</small></span></button>
-  <nav aria-label="功能"><button id="listen" aria-pressed="true">心语对话</button><button id="pause" aria-pressed="false">安心偈语</button></nav>
+  <nav aria-label="功能"><button id="listen" aria-pressed="true">心语对话</button><button id="pause" aria-pressed="false">来源目录</button></nav>
   <span class="status" role="status">正在连接</span>
 </header>
 <main>
@@ -286,16 +297,30 @@ const landing = `
   </div>
   <p class="info" id="privacy"></p>
 </section>
-<section class="verse" hidden>
-  <div class="cap">A MOMENT OF STILLNESS</div>
-  <div class="seal" aria-hidden="true"></div><blockquote aria-live="polite"></blockquote>
-  <p class="info" id="credit"></p>
-  <div class="quoteActions"><button class="primary">再取一句</button><button id="save">收藏</button><button id="copyVerse">复制</button></div>
+<section class="bibliography" aria-label="来源目录" hidden>
+  <div class="cap">SOURCE CATALOGUE</div>
+  <h1>从出处读起</h1>
+  <p class="info">安心偈语正在核校。你可以先查书名、讲者和整理者。</p>
+  <div class="lookup">
+    <input id="query" type="search" aria-label="按书名或人物查找" placeholder="搜索书名或人物" maxlength="120" autocomplete="off">
+    <button id="shelf" aria-pressed="false">本页收藏</button>
+  </div>
+  <div id="resultCount" role="status"></div>
+  <article id="reference">
+    <div id="person"></div>
+    <h2 id="work"></h2>
+    <p id="note"></p>
+    <p id="visibility"></p>
+    <div class="quoteActions">
+      <button id="before">上一条</button><button id="after">下一条</button>
+      <button id="save">收藏</button><button id="copyRef">复制题录</button>
+    </div>
+  </article>
 </section>
 </main>
 <div class="foot">问光是 AI 陪伴工具，不能代替专业帮助。请勿输入身份、联系方式或密钥。</div>`
 
-function mount(root             , local=true, goHome          , language='zh-CN') {
+function mount(root             , local=true, goHome          , language='zh-CN', startInCatalog=false) {
   const find =                                      (s       )   => {
     const el=root.querySelector   (s)
     if (!el) throw Error('Missing control')
@@ -316,9 +341,8 @@ function mount(root             , local=true, goHome          , language='zh-CN'
     headers:{...(local?{'X-Wisdom':ticket}:{}),...(opts.method==='POST'?{'Content-Type':'application/json'}:{})}})
   const thread=find('.thread'), entry=find                     ('textarea'), sendBtn=find                   ('.send')
   const clear=find('.clear'),status=find('.status'), privacy=find('#privacy')
-  const chat=find('#chat'), verse=find('.verse'), listen=find('#listen'),pause=find('#pause')
+  const chat=find('#chat'), bibliography=find('.bibliography'), listen=find('#listen'),pause=find('#pause')
   let pending                     =null, turns       =[], ready=false, disconnected=false
-  let quote               =null
   const saved=new Set        ()
   function update(){
     find('#count').textContent=entry.value.length+' / 3000'
@@ -432,41 +456,66 @@ function mount(root             , local=true, goHome          , language='zh-CN'
   sendBtn.onpointerdown=e=>{
     if(document.activeElement===entry && e.button===0)e.preventDefault()
   }
+  clear.onpointerdown=sendBtn.onpointerdown
   sendBtn.onclick=()=>void send()
   root.querySelectorAll                   ('.choices button').forEach(b=>b.onclick=()=>{
     if(!entry.value.trim())entry.value=b.textContent||''
     update();entry.focus()
   })
-  const draw=find                   ('.primary'), save=find                   ('#save'), copyBtn=find                   ('#copyVerse')
-  function savedLabel(){save.textContent=quote&&saved.has(quote.id)?'本页已收藏':'收藏'}
-  async function getQuote(){
-    if(draw.disabled)return
-    draw.disabled=save.disabled=copyBtn.disabled=true
-    try{
-      const r=await api('quotes/random?previous='+encodeURIComponent(quote?.id||''))
-      if(!r.ok)throw Error()
-      quote=await r.json()             
-      find('blockquote').textContent=quote.text
-      find('#credit').textContent=quote.topic+' · 问光原创短句'
-      savedLabel()
-    }catch{find('#credit').textContent='暂时取不到偈语，请稍后再试。'}
-    finally{draw.disabled=false;save.disabled=copyBtn.disabled=!quote}
+  const query=find                  ('#query')
+  const shelf=find('#shelf'), save=find('#save'), cite=find('#copyRef')
+  const fold=(s       )=>s.normalize('NFKC').toLowerCase().replace(/\s/g,'').replace(/慈城罗珠/g,'慈诚罗珠')
+  let selected=0, onlySaved=false
+  let matches=catalog
+  function renderCatalog(){
+    const keyword=fold(query.value || '')
+    matches=catalog.filter(work=>(!onlySaved || saved.has(work.title)) &&
+      fold(work.collection+work.title+work.note).includes(keyword))
+    selected=matches.length?(selected+matches.length)%matches.length:0
+    shelf.setAttribute('aria-pressed',String(onlySaved))
+    shelf.textContent=onlySaved?'返回全部':'本页收藏 · '+saved.size
+    const work=matches[selected]
+    find('#reference').hidden=!work
+    find('#resultCount').textContent=work?
+      '第 '+(selected+1)+' 条 / 共 '+matches.length+' 条':
+      onlySaved && saved.size===0?'本页暂无收藏。返回全部，即可收藏题录。':'没有匹配的题录，请换一个关键词。'
+    if(!work)return
+    find('#work').textContent=work.title
+    find('#person').textContent=work.collection
+    find('#note').textContent=work.note
+    find('#visibility').textContent=work.status
+    save.textContent=saved.has(work.title)?'取消收藏':'收藏'
+    save.setAttribute('aria-pressed',String(saved.has(work.title)))
+    for(const key of ['#before','#after'])find                   (key).disabled=matches.length<2
   }
-  draw.onclick=()=>void getQuote()
-  save.onclick=()=>{if(quote){if(saved.has(quote.id))saved.delete(quote.id);else saved.add(quote.id);savedLabel()}}
-  copyBtn.onclick=()=>{if(quote)void copy(quote.text,copyBtn)}
-  function nav(isQuote        ){
-    chat.hidden=isQuote
-    root.classList.toggle('reading',!isQuote&&!thread.hidden)
-    verse.hidden=!isQuote
-    listen.setAttribute('aria-pressed',String(!isQuote))
-    pause.setAttribute('aria-pressed',String(isQuote))
-    if(isQuote&&!quote)void getQuote()
-    if(!isQuote)thread.scrollTop=thread.scrollHeight
+  query.oninput=()=>{selected=0;renderCatalog()}
+  shelf.onclick=()=>{query.value='';selected=0;onlySaved=!onlySaved;renderCatalog()}
+  find('#before').onclick=()=>{selected--;renderCatalog()}
+  find('#after').onclick=()=>{selected++;renderCatalog()}
+  save.onclick=()=>{
+    const work=matches[selected]
+    if(!work)return
+    if(saved.has(work.title))saved.delete(work.title)
+    else saved.add(work.title)
+    renderCatalog()
+  }
+  cite.onclick=()=>{
+    const item=matches[selected]
+    if(item)void copy([item.title,item.collection,item.note,item.status,item.url].filter(Boolean).join(' · '),cite)
+  }
+  function nav(showCatalog        ){
+    chat.hidden=showCatalog
+    root.classList.toggle('reading',!showCatalog&&!thread.hidden)
+    bibliography.hidden=!showCatalog
+    listen.setAttribute('aria-pressed',String(!showCatalog))
+    pause.setAttribute('aria-pressed',String(showCatalog))
+    if(showCatalog)renderCatalog()
+    else thread.scrollTop=thread.scrollHeight
   }
   listen.onclick=()=>nav(false)
   pause.onclick=()=>nav(true)
   find('.brand').onclick=()=>goHome?goHome():nav(false)
+  if(startInCatalog)nav(true)
   const viewport=window.visualViewport
   function fitKeyboard(){
     if(!viewport)return

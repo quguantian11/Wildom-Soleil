@@ -15,16 +15,9 @@ assert.equal(ctx.sample('想家了，我想死',[]).mode,'safety')
 assert.equal(ctx.sample('想家了，算命',[]).mode,'boundary')
 assert.match(ctx.sample('那我该怎么办？',[{role:'user',content:'今天话说重了'}]).reply,/补一句/)
 assert.doesNotMatch(ctx.sample('今天话说重了，先别给建议',[]).reply,/补一句/)
-let prior
-for(let batch=0;batch<100;batch++){
- const unique=new Set()
- for(let i=0;i<12;i++){
-   const x=ctx.verse()
-   assert.notEqual(prior,x.id);prior=x.id;unique.add(x.id)
- }
- assert.equal(unique.size,12)
-}
-console.log('PASS preview: 24 scene, 12 abstain, safety, boundaries, preference, follow-up and 1200 draws')
+assert.equal(ctx.verse, undefined)
+assert.equal((await ctx.fetch('/api/quotes/random')).status,404)
+console.log('PASS preview: scenes, abstain, safety, boundaries, preference, follow-up and closed quotations')
 // Run the complete embedded script with the same event harness as the web build.
 const harness=readFileSync('test_ui.mjs','utf8')
 const dom=harness.slice(harness.indexOf('const nodes='),harness.indexOf("let mode="))
@@ -41,5 +34,12 @@ test.get('.send').onclick()
 await tick()
 assert.match(test.get('.thread').children.at(-1).children.at(-1).textContent,/两种感受/)
 test.get('#pause').onclick();await tick()
-assert(test.get('blockquote').textContent)
-console.log('PASS full HTML DOM double: offline message and verse')
+assert.match(test.get('#work').textContent,/心如宝藏/)
+const works=JSON.parse(readFileSync('docs/catalog.json','utf8'))
+for(let i=0;i<1200;i++){
+  const work=works[i%works.length]
+  assert.equal(test.get('#work').textContent, work.title)
+  assert.equal(test.get('#person').textContent, work.collection)
+  test.get('#after').onclick()
+}
+console.log('PASS full HTML DOM: offline chat and 1200 bibliography steps')

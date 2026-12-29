@@ -31,7 +31,7 @@ class Rehearsal(unittest.TestCase):
         refs=json.loads((HERE/'docs/provenance.json').read_text(encoding='utf8'))
         self.assertEqual(len({r['id'] for r in refs}),12)
         self.assertEqual({r['id'] for r in refs},{s['id'] for s in SCENES})
-        self.assertTrue(all(r['status']=='hold' and r['links'] and not r['retrieval_enabled'] for r in refs))
+        self.assertTrue(all(r['status']=='hold' and r['kind']=='dialogue_fixture' and r['links']==[] and r['retrieval_enabled'] is False for r in refs))
     def test_switch(self):
         msg='今天话说重了'
         hist=[dict(role='user',content=msg),dict(role='assistant',content=demo(msg,[]))]

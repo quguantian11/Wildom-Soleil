@@ -12,7 +12,7 @@ async def generate_reply(message,language,history):
  if decision == "limited":
   return {"mode":"limited","reply":"这段时间的对话次数已达上限，请稍后再试。"}
  if decision != "allow":
-  return {"mode":"unavailable","reply":"本机测试额度已用完，或暂时无法核对额度。你仍可以查看安心偈语。"}
+  return {"mode":"unavailable","reply":"本机测试额度已用完，或暂时无法核对额度。你仍可以查阅来源目录。"}
  messages=[{'role':'system','content':system(language,message,history)}]
  for item in history[-6:]:
   if item.get('role') in ('user','assistant') and isinstance(item.get('content'),str):

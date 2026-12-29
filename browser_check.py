@@ -15,6 +15,8 @@ def check():
         errors=[]
         p.on('pageerror',lambda e:errors.append(str(e)))
         p.set_default_timeout(5000)
+        p.add_init_script("""document.addEventListener('securitypolicyviolation', e => {
+          window.cspErrors=(window.cspErrors||[]).concat(e.violatedDirective)})""")
         p.goto(srv.url+'/#'+srv.ticket)
         p.get_by_text('离线演示',exact=True).wait_for()
         p.evaluate("document.fonts.ready")
@@ -31,18 +33,27 @@ def check():
         p.locator('.assistant').wait_for()
         assert '停顿' in p.locator('.assistant').inner_text()
         p.locator('#pause').click()
-        p.locator('blockquote').filter(has_text='').wait_for()
-        p.wait_for_function("document.querySelector('blockquote').textContent.length>0")
-        assert p.locator('.seal').evaluate("e=>getComputedStyle(e).maskImage.includes('data:image/svg+xml')")
-        if '--shots' in sys.argv:p.screenshot(path=f'/tmp/verse{w}.png')
-        first=p.locator('blockquote').inner_text()
-        p.locator('.primary').click()
-        p.wait_for_function("s=>document.querySelector('blockquote').textContent!==s",arg=first)
+        p.locator('#work').filter(has_text='心如宝藏').wait_for()
+        if '--shots' in sys.argv:p.screenshot(path=f'/tmp/catalog{w}.png',full_page=True)
+        p.locator('#after').click()
+        assert p.locator('#person').inner_text()=='沈卫荣'
+        p.locator('#save').click()
+        p.locator('#shelf').click()
+        assert '共 1 条' in p.locator('#resultCount').inner_text()
+        p.locator('#save').click()
+        assert p.locator('#reference').is_hidden()
+        p.locator('#shelf').click()
+        for query in ('慈城罗珠','慈诚罗珠','family','沈卫荣','侯浩然'):
+            p.locator('#query').fill(query)
+            assert p.locator('#reference').is_visible()
+            assert p.evaluate('document.body.scrollWidth<=innerWidth')
+        p.locator('#query').fill('NONE__')
+        assert p.locator('#reference').is_hidden()
         p.locator('#listen').click()
         p.locator('textarea').fill('我还是很难过。')
         with p.expect_request('**/api/chat') as event:p.locator('.send').click()
         assert len(event.value.post_data_json['history'])==2
-        p.get_by_text('你刚才说的那件事',exact=False).wait_for()
+        p.get_by_text('我在听。你可以按自己的节奏慢慢说。',exact=True).wait_for()
         if '--shots' in sys.argv:p.screenshot(path=f'/tmp/t{w}.png')
         p.on('dialog',lambda dialog:dialog.accept())
         p.locator('.clear').click()
@@ -51,6 +62,7 @@ def check():
         with p.expect_request('**/api/chat') as event:p.locator('.send').click()
         assert event.value.post_data_json['history']==[]
         p.get_by_text('安全支持',exact=True).wait_for()
+        assert not p.evaluate("window.cspErrors||[]")
         p.reload()
         p.get_by_text('离线演示',exact=True).wait_for()
         assert p.locator('.row').count()==0 and not errors,errors

@@ -16,10 +16,6 @@ if exist "..\WISDOM-Start-Fix\.venv\Scripts\python.exe" call :probe "..\WISDOM-S
 if defined WISDOM_PY goto found
 if exist "..\..\WISDOM-Start-Fix\.venv\Scripts\python.exe" call :probe "..\..\WISDOM-Start-Fix\.venv\Scripts\python.exe"
 if defined WISDOM_PY goto found
-if exist "D:\工作\问光\WISDOM-Start-Fix\.venv\Scripts\python.exe" call :probe "D:\工作\问光\WISDOM-Start-Fix\.venv\Scripts\python.exe"
-if defined WISDOM_PY goto found
-if exist "D:\工作\问光\WISDOM-Start-Fix\WISDOM-Start-Fix\.venv\Scripts\python.exe" call :probe "D:\工作\问光\WISDOM-Start-Fix\WISDOM-Start-Fix\.venv\Scripts\python.exe"
-if defined WISDOM_PY goto found
 if exist "%USERPROFILE%\.workbuddy\binaries\python\versions\3.13.12\python.exe" call :probe "%USERPROFILE%\.workbuddy\binaries\python\versions\3.13.12\python.exe"
 if defined WISDOM_PY goto found
 if exist "%USERPROFILE%\.workbuddy\binaries\python\versions\3.13.14\python.exe" call :probe "%USERPROFILE%\.workbuddy\binaries\python\versions\3.13.14\python.exe"

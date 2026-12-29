@@ -36,20 +36,9 @@ function sample(message,history){
  if(message.includes('总在责怪自己'))return demo('心里那句责怪自己的话，听久了也会累。')
  return demo('你可以按自己的节奏说，想到哪儿就说到哪儿。')
 }
-let deck=[],last=''
-function verse(){
- if(!deck.length){
-    deck=scenes.slice()
-    for(let n=deck.length-1;n>0;n--){const i=Math.floor(Math.random()*(n+1)); [deck[n],deck[i]]=[deck[i],deck[n]]}
-    if(deck.at(-1).id===last)deck.unshift(deck.pop())
- }
- const card=deck.pop()
- last=card.id
- return {id:last,text:card.verse,topic:card.topic}
-}
 async function fetch(path,opts){
  let data={live:false}
- if(path.startsWith('/api/quotes'))data=verse()
+ if(path!=='/api/status' && path!=='/api/chat')return {ok:false,status:404,json:async()=>({detail:'not_available'})}
  if(path==='/api/chat'){
    const body=JSON.parse(opts.body)
    data=sample(body.message,body.history)

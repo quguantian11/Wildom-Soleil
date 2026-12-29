@@ -26,6 +26,7 @@ async def run():
                 assert (await c.post('/api/chat',json={'message':msg})).json()['mode']=='demo'
         print('2 ordinary chat cases passed')
         assert (await c.get('/api/health')).status_code==200
-        assert (await c.get('/api/quotes/random')).json()['text']
-        print('health and quote smoke passed')
+        quote=await c.get('/api/quotes/random')
+        assert quote.status_code == 404 and quote.json()=={'detail':'no_approved_quotes'}
+        print('health and closed quote endpoint passed')
 asyncio.run(run())
