@@ -1,0 +1,18 @@
+[
+  {
+    "id": "DEMO-001",
+    "kind": "source_metadata",
+    "layer": "commentary",
+    "edition": "synthetic-edition",
+    "locator": "test-page-1",
+    "role": "test-speaker",
+    "witness": "synthetic-source-A",
+    "request": "display",
+    "permitted": ["internal"],
+    "checks": {
+      "rights": false, "provenance": true, "fidelity": false,
+      "interpretation": false, "editing": false, "suitability": false, "use": false
+    },
+    "review": {}
+  }
+]
