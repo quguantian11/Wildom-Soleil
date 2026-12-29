@@ -181,3 +181,25 @@ body:has(.wisdomWeb){margin:0}
 .soleil-mark{display:block;flex:none;width:46px;height:46px;color:var(--rust,#934127)}
 @media(max-width:720px){.soleil-mark{width:38px;height:38px}}
 @media(prefers-contrast:more){.soleil-mark,.wisdomWeb .byline small:before,.wisdomWeb .seal{color:#0d2642}}
+
+/* Public bibliography. No external fonts, tracking, page loads or quote requests. */
+.wisdomWeb .bibliography{padding:26px 10px 18px;text-align:center}
+.wisdomWeb .bibliography h1{font-size:clamp(27px,4vw,41px);margin:8px 0}
+.wisdomWeb .bibliography .info{margin:6px 0 20px}
+.wisdomWeb .lookup{display:flex;align-items:center;gap:10px}
+.wisdomWeb #query{flex:1;min-width:0;background:#fffefbf5;border:1px solid var(--line);border-radius:23px;font:16px var(--sans);padding:12px 18px;color:var(--ink)}
+.wisdomWeb #shelf{font-size:14px;padding:10px 6px;color:var(--rust)}
+.wisdomWeb #resultCount{font-size:13px;margin:18px 0;color:var(--quiet)}
+.wisdomWeb #reference{padding:28px 18px;background:#fffdf7ed;border:1px solid var(--line);border-radius:22px;overflow-wrap:anywhere}
+.wisdomWeb #person{font-size:14px;letter-spacing:.1em;color:var(--rust)}
+.wisdomWeb #work{font:500 clamp(22px,3vw,30px)/1.5 var(--serif);text-wrap:balance;margin:14px 0}
+.wisdomWeb #note{font-size:15px;line-height:1.7;margin:8px 0}
+.wisdomWeb #visibility{font-size:13px;color:var(--quiet)}
+.wisdomWeb #save[aria-pressed=true]{background:var(--ink);color:white}
+.wisdomWeb #reference .quoteActions{margin:24px 0 0}
+@media(max-width:520px){
+ .wisdomWeb .bibliography{padding:14px 0}
+ .wisdomWeb #reference{padding:20px 14px}
+ .wisdomWeb #reference .quoteActions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ .wisdomWeb #reference .quoteActions button{padding:10px 6px;font-size:14px}
+}
