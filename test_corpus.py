@@ -108,12 +108,14 @@ class TestCorpus(unittest.TestCase):
             if row["url"]:
                 url = urlsplit(row["url"])
                 self.assertEqual(url.scheme, "https")
-                self.assertIn(url.netloc, {"www.thepaper.cn", "siddharthasintent.org",
+                self.assertIn(url.netloc, {"siddharthasintent.org",
                                            "www.khenposodargye.org", "khenposodargye.org"})
         for name in ("web/app.js", "WISDOM-offline.html"):
             text = (ROOT / name).read_text(encoding="utf-8")
-            for row in rows:
-                self.assertIn(row["title"], text)
+            marker = "const catalog="
+            self.assertEqual(text.count(marker), 1)
+            embedded, _ = json.JSONDecoder().raw_decode(text.split(marker, 1)[1])
+            self.assertEqual(embedded, rows)
             self.assertNotIn("card.verse", text)
             self.assertNotIn("/api/quotes/random", text)
 
