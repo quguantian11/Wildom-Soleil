@@ -21,9 +21,9 @@ const landing = `
 <section class="bibliography" aria-label="来源目录" hidden>
   <div class="cap">SOURCE CATALOGUE</div>
   <h1>从出处读起</h1>
-  <p class="info">安心偈语正在核校。你可以先查书名、讲者和整理者。</p>
+  <p class="info">安心偈语正在核校。你可以先按书名或主题查找来源。</p>
   <div class="lookup">
-    <input id="query" type="search" aria-label="按书名或人物查找" placeholder="搜索书名或人物" maxlength="120" autocomplete="off">
+    <input id="query" type="search" aria-label="按书名或主题查找" placeholder="搜索书名或主题" maxlength="120" autocomplete="off">
     <button id="shelf" aria-pressed="false">本页收藏</button>
   </div>
   <div id="resultCount" role="status"></div>
