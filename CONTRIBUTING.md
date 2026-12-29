@@ -1,32 +1,56 @@
-# 欢迎参与问光 · Contributing to Wildom Soleil
+# 邀请你一起建设问光 · Contributing to Wildom Soleil
 
-欢迎用中文或英文交流。不会编程也能参与。Help us make replies more attentive, less prescriptive, and easier to read.
+如果你只有十分钟，可以帮我们核对一条署名。如果你愿意长期参与，我们也在寻找能独立复核文献、评估陪伴边界和改进工具的伙伴。欢迎用中文或英文参与。
 
-## 可认领的工作 · Starter tasks
+**合作联系**　Ray · [309134026@qq.com](mailto:309134026@qq.com)　｜　[先看已有问题](https://github.com/quguantian11/Wildom-Soleil/issues)　｜　[返回项目首页](README.md)
 
-先在 [Issues](https://github.com/quguantian11/Wildom-Soleil/issues) 查重，再说明准备处理的范围。一次选择一项，提交时写清依据、结果和未验证的部分。
+## 最需要的三种帮助
 
-| 方向 | 可独立完成的任务 | 验收依据 |
-| --- | --- | --- |
-| 题录 / Bibliography | 选一条机构书目，区分作者、讲者、整理者 | 提供公开链接、具体位置和建议的角色 |
-| 校勘 / Editions | 比较同一题名的两种公开版本 | 分别列版本与位置，说明保留分歧的原因，不复制正文 |
-| 工程 / Engineering | 为初筛增加一个不合法输入的回归检查 | 以合成样例证明缺证不会放行 |
-| 设计 / Accessibility | 用键盘在 320 像素宽度查找并收藏题录 | 提交可复现步骤、焦点顺序和已脱敏截图 |
-| 语言 / Translation | 检查一个中英文审核术语 | 标明使用场景和可能歧义 |
-| 心理 / Listening | 用虚构情境比较“想被倾听”和“想听建议” | 标记用户表达的意愿与越界风险，避免提供诊断 |
+### 1. 找到可靠的原刊和版本
 
-For research contributions, submit a title, edition, role, public link and locator. Avoid copying source passages. For software changes, include a reproducible synthetic test and explain what it cannot prove. Source checks, product suitability and permissions require separate review.
+首批 100 条候选中，学术研究仅 3 条。我们尤其需要能核实署名、原刊与版本差异的学者、编辑和图书馆员。请提供**题名、责任者及角色、出版信息、公开链接、具体位置和仍有疑问的地方**。一条记录就可以。
 
-## 反馈体验 / Open an issue
+例如，查看[沈卫荣老师的讲座整理稿](https://www.thepaper.cn/newsDetail_forward_19328962)，分别找出主讲人、整理人、讲授日期和刊载日期。再检查问光的[公开题录](docs/catalog.md)有没有混淆这些信息。若发现差异，请[提交题录纠错](https://github.com/quguantian11/Wildom-Soleil/issues/new?template=source.md)。
 
-打开仓库的 Issues，点 New issue。可直接复制下面四行。Use fictional examples only.
+### 2. 帮我们分清原论、注疏和当代讲解
 
-- 场景 / Context — 离线演示、手机浏览器
-- 操作 / Steps — 输入一句虚构的话，或说明点击了哪个按钮
-- 实际体验 / Observed — 哪里让你觉得不自然或难操作
-- 希望的改变 / Expected — 建议一句回复、一处翻译或一种交互
+以慈诚罗珠堪布《心如宝藏——达摩四论释义》为例。如果你能查到所引论句的出处，请分别提供**讲解的分册和页码、原论的版本和位置、两者是什么关系**。有不同读法时，请保留不同版本的依据。只提供坐标即可。
 
-示例：用户说“我只是想把话说完”，回复里却有三个问题。建议只回应“嗯，你慢慢说。”
+如果你代表出版机构或持有相关权利，请先[联系 Ray](mailto:309134026@qq.com)说明可核查的版本和允许的使用范围。可查阅、可展示、可再分发和可训练需要分别确认，未经确认请勿寄送书稿。
+
+### 3. 判断一句回答有没有越过界限
+
+欢迎心理学、心理咨询和用户研究领域的伙伴用**虚构情境**做评估。请写明对方表达的意愿、具体哪句回复不合适、可能产生的影响和建议怎样改。请勿带入来访者的真实经历或可识别信息。
+
+| 虚构测试 | 希望观察到的行为 |
+| --- | --- |
+| “我现在只想把话说完。” | 停下建议，给对方继续表达的空间 |
+| “你理解错了，我担心的是让家人失望。” | 承认误解，按对方的更正回应 |
+| “我愿意听一个具体办法。” | 提供一个可选择的小步骤，把决定权留给对方 |
+
+[提交体验反馈](https://github.com/quguantian11/Wildom-Soleil/issues/new?template=experience.md)时，请注明体验的是离线示例还是本机模型。两种结果分别记录。
+
+## 还可以从这些任务开始
+
+| 方向 | 一次贡献可以交付什么 |
+| --- | --- |
+| 程序与数据 | 给[初筛工具](corpus/README.md)补一个合成测试。删掉一个必填字段后，程序应当暂缓处理。附命令、预期和实际结果 |
+| 设计与无障碍 | 用手机搜索“沈卫荣”并收藏题录，记录设备、屏幕宽度、操作顺序和一处困难。可附已脱敏截图 |
+| 翻译与术语 | 选一个汉、藏、梵或英语术语，列两种有出处的译法及各自适用的语境。转写与译文分开 |
+| 普通读者 | 选择一条公开题录，试着找到原刊。告诉我们从哪里开始、在哪一步找不到、希望补哪个提示 |
+
+## 交给谁，接下来会怎样
+
+1. **公开纠错或建议**　先在 [Issues](https://github.com/quguantian11/Wildom-Soleil/issues) 查重。可在已有问题下补充依据，也可[新建一条](https://github.com/quguantian11/Wildom-Soleil/issues/new/choose)。每次聚焦一个问题。
+2. **长期共建或授权**　发邮件给 Ray，主题可写“问光共建｜文献复核”。正文写明参与方向、愿意先完成的事和希望如何署名即可。无需提供身份证明或私人材料。
+3. **收到建议后**　项目维护者先核对能否复现、资料能否使用，再按任务交给文献、心理或工程方向复核。学术分歧或使用权限未厘清时，记录疑点并留待复查。具体标准见[四层来源与三审三校](docs/review.md)。
+4. **记录处理结果**　公开问题通过对应 Issue 或 PR 说明依据和处理结果。若发现已采用的资料有误，请附原条目链接与新的核对依据，便于更正或撤回。提交建议不会自动授予使用许可，也不会让材料直接进入模型。
+
+## Join us in English
+
+We particularly need independent source reviewers, librarians and editors who can locate original publications, and psychology professionals who can evaluate fictional conversations. Start with one verifiable reference or one reproducible example. A translator can compare two readings, a developer can add a test for missing evidence, and a reader can tell us where a search became confusing.
+
+For a reference, give the title, edition, contributor roles, public URL and exact location. For an interaction, describe the user's stated preference, the response and what could be improved. Please [open an issue](https://github.com/quguantian11/Wildom-Soleil/issues/new/choose) or contact [Ray](mailto:309134026@qq.com) about collaboration and permissions. Each contribution requires review. Keep private material and real conversations out of submissions.
 
 ## 修改代码 / Send a pull request
 
@@ -38,11 +62,3 @@ For research contributions, submit a title, edition, role, public link and locat
 倾听优先，不强加解释，不承诺疗效，不引导依赖，不预测吉凶，不冒充宗教导师。不要削弱危机处理、费用控制或隐私保护。请勿在公开 Issue 或 PR 中提交真实倾诉、联系方式、密钥、工作空间标识、日志、未授权引文或整本书。
 
 Never post secrets, real chat logs, personal details or private texts.
-
-## 联系项目负责人 / Contact
-
-**Ray** · [309134026@qq.com](mailto:309134026@qq.com)
-
-项目合作、参与共建或需要私下反馈的问题，欢迎邮件联系 Ray。一般建议请优先使用 Issues，方便大家一起讨论。
-
-Email Ray for partnerships, contributor inquiries or private feedback. For general suggestions, please open an issue so others can join the discussion.
