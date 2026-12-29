@@ -1,5 +1,5 @@
 from fastapi.responses import JSONResponse
-import json, random, re
+import re
 from typing import Literal
 from pathlib import Path
 from fastapi import APIRouter, HTTPException
@@ -17,14 +17,10 @@ class ChatIn(BaseModel, extra="forbid"):
  language:str=Field(default='zh-CN',max_length=10)
  history:list[Turn]=Field(default_factory=list,max_length=12)
 @router.get('/quotes/random')
-def quote_random(previous: str = ""):
- # Closed set of editorial verse IDs. No external manuscripts in this build.
- from app.services.rehearsal import SCENES
- items=[r for r in SCENES if r['id'] in {f'W{i:02d}' for i in range(1,13)}]
- if not items: raise HTTPException(404,'No quote data')
- q=random.choice([i for i in items if i['id']!=previous] or items)
- return dict(id=q['id'],text=q['verse'],topic=q['topic'],source='问光原创短句',
-             source_note='编辑示例，非经典引文',review_status='内部体验')
+def quote_random():
+    # No public quotation is cleared for this edition. Never draw from chat fixtures.
+    raise HTTPException(status_code=404, detail='no_approved_quotes')
+
 @router.post('/chat')
 async def chat(body:ChatIn):
  msg=body.message.strip()
